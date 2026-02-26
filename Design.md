@@ -17,28 +17,55 @@ Final battle to liberate the kingdom.
 The game has 17 stages in total.
 
 STAGE 1 - 2
+Mt. Eternal is one of the longest levels in the game, being comprised of three distinct areas. Alex Kidd begins on the top of the mountain and must climb down; as such, the first area is a large vertical descent, with no horizontal scrolling.
+
+Once the player reaches the bottom the second part from the first area begins automatically as Alex Kidd falls on a body of water. This is the first underwater segment in the game, allowing the player to get accustomed with the swimming controls. Both of these areas have only weaker enemies aside of one single Fishman.
+
+The second area is the first motorcycle segment in the game. If the player collected enough Baum in the first area, one can buy a Sukopako Motorcycle inside the shop right at the beginning, allowing it to zip through this area with ease.
+
+Enemies
+
+Boss
 
 STAGE 3
+Lake Fathom is set entirely underwater, with trickier enemies and terrain than the underwater area in the previous level. Two Tentacles appear in fixed spots in the level, blocking the player's path. By defeating the first Tentacles the player can reach a hidden path which leads into a open area where the player can collect lots of money.
+
+Enemies
 
 STAGE 4 - 5
+This level is divided into two distinct areas. The first area is a regular sidescrolling level, with lots of blue and red blocks blocking the path which the player has to dig through with punches. Saint Nurari waits at the end of this area, giving Alex Kidd a Peticopter and revealing to Alex that he is a prince from Radaxian.
+
+The second area is the first Peticopter level in the game. Various money bags are scattered in this area, along with red bricks and a few enemies. If Alex loses the Peticopter, he will fall in the lake area below.
+
+Enemies
+
 
 STAGE 6
 
+
 STAGE 7
+
 
 STAGE 8
 
+
 STAGE 9 - 10
+
 
 STAGE 11
 
+
 STAGE 12 - 13
+
 
 STAGE 14 - 15
 
+
 STAGE 16
 
+
 STAGE 17
+
 
 # GAMEPLAY
 ***
