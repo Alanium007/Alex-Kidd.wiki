@@ -1,3 +1,21 @@
+# NARRATIVE STRUCTURE
+***
+The game is set in the fictional kingdom of Radaxian, a world ruled by tyranny. The protagonist, Alex Kidd, is a young martial arts expert who lives on Mount Eternal, training in solitude.
+
+The story begins when Alex discovers that the peaceful kingdom of Radaxian is under the control of the evil Janken the Great, who has usurped the throne and turned the citizens to stone.
+During his journey, Alex discovers that he is actually the lost prince of Radaxian. His mission evolves from a simple adventure into a quest for identity and the restoration of righteous order.
+
+The narrative is straightforward and typical of 1980s arcade games:
+Clear motivation: defeat the tyrant.
+Linear progression through different territories.
+Encounters with generals before the final boss.
+Revelation of the hero's lineage.
+Final battle to liberate the kingdom.
+
+# ANALYSIS OF EACH LEVEL
+***
+The game has 17 stages in total.
+
 # GAMEPLAY
 ***
 Alex Kidd in Miracle World is a side-scrolling 2D platform game in which the player controls Alex as he travels through a series of connected stages, each filled with enemies, obstacles, and environmental hazards. The basic objective in every stage is to reach the end while avoiding contact with enemies and dangerous elements, since Alex dies instantly from a single hit. Movement is based on walking and jumping, and the player must carefully time jumps to cross gaps, avoid traps, and land safely on platforms. 
