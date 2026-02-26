@@ -21,4 +21,9 @@ Lluc Torner
 
 ***
 ## Index
+1. [Art](https://github.com/Alanium007/Alex-Kidd/wiki/Art)
+1. [Audio](https://github.com/Alanium007/Alex-Kidd/wiki/Audio)
+1. [Design](https://github.com/Alanium007/Alex-Kidd/wiki/Design)
+1. [General Analysis](https://github.com/Alanium007/Alex-Kidd/wiki/General-Analysis)
+1. [UI](https://github.com/Alanium007/Alex-Kidd/wiki/UI)
 # 
