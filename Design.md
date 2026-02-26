@@ -16,6 +16,30 @@ Final battle to liberate the kingdom.
 ***
 The game has 17 stages in total.
 
+STAGE 1 - 2
+
+STAGE 3
+
+STAGE 4 - 5
+
+STAGE 6
+
+STAGE 7
+
+STAGE 8
+
+STAGE 9 - 10
+
+STAGE 11
+
+STAGE 12 - 13
+
+STAGE 14 - 15
+
+STAGE 16
+
+STAGE 17
+
 # GAMEPLAY
 ***
 Alex Kidd in Miracle World is a side-scrolling 2D platform game in which the player controls Alex as he travels through a series of connected stages, each filled with enemies, obstacles, and environmental hazards. The basic objective in every stage is to reach the end while avoiding contact with enemies and dangerous elements, since Alex dies instantly from a single hit. Movement is based on walking and jumping, and the player must carefully time jumps to cross gaps, avoid traps, and land safely on platforms. 
