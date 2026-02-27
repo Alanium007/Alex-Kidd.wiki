@@ -24,51 +24,28 @@ Once the player reaches the bottom the second part from the first area begins au
 
 The second area is the first motorcycle segment in the game. If the player collected enough Baum in the first area, one can buy a Sukopako Motorcycle inside the shop right at the beginning, allowing it to zip through this area with ease.
 
-Enemies
 
-[Kaicho] > All they do is fly forward, turning back when hitting a wall.
-[Petit Fish] > All they do is swim forward endlessly, turning back when hitting a wall.
-[Fishman] > They swim slowly vertically, spitting deadly bubbles upwards whenever the player is above them or somewhat in close range.
-[Killer Fish] > They swim fast forward in a wave-like pattern, turning back when hitting a wall. Because of their more erratic pattern they're harder to deal with.
-[Kaerun] > They remain on the same position and only jump upwards when the player approaches them
-[Sasori] > All they do is march forward endlessly, turning back when hitting a wall or edge of a platform.
-
-Boss
-[Gooseka the Slippery] > Third henchman of Janken the Great. He must be defeated in a Janken match in order to progress.
 STAGE 3
 
 Lake Fathom is set entirely underwater, with trickier enemies and terrain than the underwater area in the previous level. Two Tentacles appear in fixed spots in the level, blocking the player's path. By defeating the first Tentacles the player can reach a hidden path which leads into a open area where the player can collect lots of money.
 
-Enemies
-
 STAGE 4 - 5
+
 This level is divided into two distinct areas. The first area is a regular sidescrolling level, with lots of blue and red blocks blocking the path which the player has to dig through with punches. Saint Nurari waits at the end of this area, giving Alex Kidd a Peticopter and revealing to Alex that he is a prince from Radaxian.
 
 The second area is the first Peticopter level in the game. Various money bags are scattered in this area, along with red bricks and a few enemies. If Alex loses the Peticopter, he will fall in the lake area below.
-
-Enemies
 
 STAGE 6
 
 Right at the beginning of the level is a shop where the player can buy a Peticopter. This is entirely optional, as the level can still be played without it, though it is definitely helpful as it allows the player to reach the various money bags and avoid most enemies. After helping the village, the Village Elder informs Alex that his elder brother, Igul, is imprisoned in the Radaxian Castle
 
-Enemies
-
-Boss
-
 STAGE 7
 
 Mt. Kave is a tricky level, featuring lots of blocks blocking the path and small lava pits which kill the player. Halfway through the player can obtain a Telepathy Ball, an indispensable item for the Janken matches, though it involves falling through a narrow passage and reaching the platform after a lava pit. If the skull box near the path is destroyed, the passage will increase, making it easier to enter. Without using the box, the player needs to either gain enough momentum before falling down or use a Psychic Wand to float to the platform. To exit the passage where the item is the player only needs to move forward to reveal the secret exit.
 
-Enemies
-
-Boss
-
 STAGE 8
 
 The Blakwoods involves some tough platforming, with floating blocks over large spiked pits which the player must jump on to cross. At the beginning of the level is a shop where the player can buy a Sukopako Motorcycle; the player must be very careful when crossing the level on the motorcycle, as hitting a indestructible block will cause the player to fall on the spikes and lose a life. If the player has difficulty with the platforming, it is recommended to attempt to go as far as possible with the motorcycle, then use the Psychic Wand to proceed, going forward as fast as possible while avoiding the enemies on the way.
-
-Enemies
 
 STAGE 9 - 10
 
@@ -76,15 +53,8 @@ The first area of the level involves crossing the river on the Suisui Boat. This
 
 The second area is a simple on-foot section. At the beginning is a shop where the player can purchase a Peticopter, making crossing the level easier. The player must be careful, however, as throughout the level are moving clouds which shoot lightning below at regular intervals.
 
-Enemies
-
-Boss
-
 STAGE 11
 
-Enemies
-
-Boss
 
 STAGE 12 - 13
 
@@ -92,17 +62,9 @@ Radaxian City is comprised of two very short areas. The first area has a shop an
 
 The second area is a Peticopter area which scrolls to the left; the whole area must be crossed on the vehicle, as losing it will cause Alex to fall on the deadly area below.
 
-Enemies 
-
-Boss
-
 STAGE 14 - 15
 
 In the first area of the level Alex Kidd pays a visit to High Stone, who will give Alex the Hirotta Stone and guide him to Lake Deep, but only if the player obtained the Personal Letter to the Kingdom of Nibana on Radaxian Castle; otherwise High Stone will just shoo Alex Kidd away and refuse to help, with a Ghost appearing to make him go away. The second area is a typical Sukopako Motorcycle area without any new surprises
-
-Enemies
-
-Boss
 
 STAGE 16
 
@@ -110,15 +72,16 @@ This level is one of the biggest stages in the game, featuring several hazards a
 
 Interspersed between the rooms with enemies are various trap rooms which task the player with crossing it as fast as possible while opening the path by breaking rocks; these rooms have either poisonous gas or descending walls which block the player as a spiked ceiling descends.
 
-Enemies
-
-Boss
-
 STAGE 17
 
 The lake isn't much a level as it is a playable epilogue. By diving down into the very short underwater area the player will reach a room with a door, where Alex Kidd will insert the Sun Stone Medallion and Moonlight Stone Medallion. On the room inside the player must solve the puzzle to reveal the Gold Crown, stepping on the symbols in the ground in the correct order given by the Hirotta Stone. Once the player picks the Gold Crown, the player will beat the game.
 
+CHARACTERS
 Enemies
+
+
+Boss
+
 
 # GAMEPLAY
 ***
