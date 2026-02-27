@@ -26,8 +26,15 @@ The second area is the first motorcycle segment in the game. If the player colle
 
 Enemies
 
-Boss
+[Kaicho] > All they do is fly forward, turning back when hitting a wall.
+[Petit Fish] > All they do is swim forward endlessly, turning back when hitting a wall.
+[Fishman] > They swim slowly vertically, spitting deadly bubbles upwards whenever the player is above them or somewhat in close range.
+[Killer Fish] > They swim fast forward in a wave-like pattern, turning back when hitting a wall. Because of their more erratic pattern they're harder to deal with.
+[Kaerun] > They remain on the same position and only jump upwards when the player approaches them
+[Sasori] > All they do is march forward endlessly, turning back when hitting a wall or edge of a platform.
 
+Boss
+[Gooseka the Slippery] > Third henchman of Janken the Great. He must be defeated in a Janken match in order to progress.
 STAGE 3
 
 Lake Fathom is set entirely underwater, with trickier enemies and terrain than the underwater area in the previous level. Two Tentacles appear in fixed spots in the level, blocking the player's path. By defeating the first Tentacles the player can reach a hidden path which leads into a open area where the player can collect lots of money.
