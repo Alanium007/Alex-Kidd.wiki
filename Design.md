@@ -77,11 +77,52 @@ STAGE 17
 The lake isn't much a level as it is a playable epilogue. By diving down into the very short underwater area the player will reach a room with a door, where Alex Kidd will insert the Sun Stone Medallion and Moonlight Stone Medallion. On the room inside the player must solve the puzzle to reveal the Gold Crown, stepping on the symbols in the ground in the correct order given by the Hirotta Stone. Once the player picks the Gold Crown, the player will beat the game.
 
 CHARACTERS
+
 Enemies
 
+[Kaicho / Monster Bird] > All they do is fly forward, turning back when hitting a wall.
 
-Boss
+[Kaerun / Monster Frog] > They remain on the same position and only jump upwards when the player approaches them.
 
+[Sasori / Scorpion] > All they do is march forward endlessly, turning back when hitting a wall or edge of a platform.
+
+[Petit Fish / Poisonous Fish] > All they do is swim forward endlessly, turning back when hitting a wall.
+
+[Killer Fish] > They swim fast forward in a wave-like pattern, turning back when hitting a wall. Because of their more erratic pattern they're harder to deal with.
+
+[Fishman / Merman] > They swim slowly vertically, spitting deadly bubbles upwards whenever the player is above them or somewhat in close range.
+
+[Rolling Rock] > They continuously move forward endlessly, falling from platforms and turning back when hitting a wall.
+
+[Derobat / Bat] > They move fast forward in a wave-like pattern, turning back when hitting a wall. They're especially dangerous on enclosed spaces due to their small hitboxes making them hard to hit consistently.
+
+[Tekkochan / Monkey] > They appear high up on the trees in the background, safely out of the player's reach from where they continuously toss green fruits in the player's direction. The only way to reach them is by using a high platform or with the Sukopako Motorcycle.
+
+[Daruman / Hopper] > They constantly move forward by hopping a short distance, turning back when hitting a wall.
+
+[Tatuzo / Sea Horse] > They swim around, moving forward and back while floating about.
+
+[Tentacles / Octopus] > They're stationery enemies, blocking the path with one large segmented tentacle which they flail about. In order to defeat them the player must destroy each segment of their large tentacle first.
+
+[Fly Fish] > Appearing in the Pedicopter and Suisui Boat segments, they jump out of the water in an attempt to hit the player.
+
+[Flame] > They are completely indestructible, standing still or moving in a circular pattern, thus serving more as obstacles. They can only be destroyed if the player punches or kicks an obstacle at them.
+
+[Ghost] > They usually pop out of certain interrogation boxes when these are destroyed or pink skull boxes when stepped on, and begin chasing Alex Kidd. They are indestructible, so all the player can do is run away from them when they appear.
+
+Bosses
+
+[Gooseka the Slippery / "Stone-Head"] > Third henchman of Janken the Great. He is a secondary antagonist who must be defeated in Janken matches in order to progress. Gooseka appears in two locations: just prior to Alex reaching Lake Fathom, and at the Radaxian Castle.
+
+[Ox] > Large red bull which is fought at the end of the Village of Namui. All it does is constantly charge forward, changing its direction when reaching the corners of the screen. Every time it gets hit it is pushed back before resuming his charging, becoming faster every time.
+
+[Chokkinna the Sly] > Second henchman of Janken the Great. He is a secondary antagonist who must be defeated at Janken in order to progress. Chokkinna appears in two locations in the game: at the end of Mt. Kave, and in the City of Radaxian.
+
+[Grizzly Bear] > Large humanoid bear carrying a sword. All it does is move forward, attempting to hit the player with the sword. The fight is made more complicated due to the presence of a Tekkochan in one of the trees in the background.
+
+[Parplin the Pursuer / "Paper-Head"] > First henchman of Janken the Great. He is a secondary antagonist who must be defeated at Janken in order to progress. Parplin appears in two locations in the game: at the end of Bingoo Lowland, and in the Kingdom of Nibana.
+
+[Janken the Great / Janken / King / Emperor] > An alien invader of Radaxian and alleged kidnapper of King Thunder. During his boss fight Janken simply stands still on the same spot he is when the player enters his room, constantly shooting energy balls which travel forward in a wave pattern. The player can easily exploit a blind spot right in front of him, thus avoiding his shots while being able to safely hit him.
 
 # GAMEPLAY
 ***
