@@ -11,7 +11,7 @@ The game consists of 17 stages. At the end of some stages, Alex has to face a Bo
 
 ***
 ## Team memebers
-Alan del Tio
+Alan del Tío
 
 Ian León
 
