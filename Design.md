@@ -80,7 +80,7 @@ CHARACTERS
 ENEMIES
 | Sprite | Name | Description |
 |:---|:---:|:---|
-|| All they do is fly forward, turning back when hitting a wall. |
+|| [Kaicho / Monster Bird] |  All they do is fly forward, turning back when hitting a wall. |
 || [Kaerun / Monster Frog] | They remain on the same position and only jump upwards when the player approaches them. |
 || [Sasori / Scorpion] | All they do is march forward endlessly, turning back when hitting a wall or edge of a platform. |
 || [Petit Fish / Poisonous Fish] | All they do is swim forward endlessly, turning back when hitting a wall. |
