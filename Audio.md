@@ -115,7 +115,7 @@ The game includes several distinct music tracks that correspond to gameplay stat
 
 | Track Name | Usage |
 |-----------|------|
-| Title Theme | Main menu and title screen |
+| [Title Theme](https://sounds.spriters-resource.com/master_system/alexkiddmw/asset/406813/) | Main menu and title screen |
 | Main Stage Theme | Default overworld gameplay |
 | Castle Theme | Castle and dungeon areas |
 | Underwater Theme | Swimming sections |
