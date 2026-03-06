@@ -1,3 +1,12 @@
+# PAGE CONTENT
+* Narrative structure
+* Analysis of each level
+> * Stage 1 - 2
+> * Stage 1 - 2
+> * Stage 1 - 2
+> * Stage 1 - 2
+> * Stage 1 - 2
+> * Stage 1 - 2
 # NARRATIVE STRUCTURE
 ***
 The game is set in the fictional kingdom of Radaxian, a world ruled by tyranny. The protagonist, Alex Kidd, is a young martial arts expert who lives on Mount Eternal, training in solitude.
