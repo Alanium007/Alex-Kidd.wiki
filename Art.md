@@ -3,3 +3,9 @@ Alex Kidd in Miracle World (1986) features 8-bit, sprite-based art designed by S
 
 # Cover
 This image shows the cover of Alex Kidd Miracle World
+
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/alex-kidd-cover.jpg)
+
+# Game Manual
+
+
