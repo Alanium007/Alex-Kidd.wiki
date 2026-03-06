@@ -8,7 +8,11 @@ This image shows the cover of Alex Kidd Miracle World.
 
 # Game Manual
 Unlike the video game, the manual is not very colorful, using white as a background, black for the text and blue for the drawings.
+
 This is the cover of the manual
+
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/1.png)
+
 
 
 
