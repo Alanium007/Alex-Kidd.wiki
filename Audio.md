@@ -97,3 +97,120 @@ Music tracks are typically organized into:
 3. **Optional transition sections**
 
 Example structure:
+
+Track
+├── Intro Pattern
+├── Loop Pattern A
+├── Loop Pattern B
+└── Loop Pattern A (repeat)
+
+
+This approach allows longer-feeling music using minimal data.
+
+---
+
+## Music Tracks
+
+The game includes several distinct music tracks that correspond to gameplay states.
+
+| Track Name | Usage |
+|-----------|------|
+| Title Theme | Main menu and title screen |
+| Main Stage Theme | Default overworld gameplay |
+| Castle Theme | Castle and dungeon areas |
+| Underwater Theme | Swimming sections |
+| Peticopter Theme | Helicopter vehicle stages |
+| Sukopako Theme | Motorcycle vehicle stages |
+| Janken Theme | Rock–paper–scissors boss encounters |
+| Stage Start Jingle | Played at the start of each level |
+| Item Jingle | Triggered when collecting items |
+| Game Over | Played when the player loses |
+| Ending Theme | Played after completing the game |
+
+All tracks are optimized for the **three tone channels + one noise channel** limitation.
+
+---
+
+## Sound Effects
+
+Sound effects are triggered by specific gameplay events.
+
+### Common Sound Effects
+
+| Event | Description |
+|------|-------------|
+| Jump | Short tone sweep |
+| Punch | Impact sound |
+| Coin collection | Short melodic jingle |
+| Enemy defeat | Noise burst |
+| Vehicle activation | Mechanical tone effect |
+| Boss interaction | Jingle trigger |
+| Player damage | Low-pitched alert tone |
+
+### Channel Priority
+
+Sound effects can temporarily override music channels.
+
+Typical priority order:
+
+1. Player actions
+2. Enemy actions
+3. Environmental effects
+4. Background music
+
+When a sound effect is triggered, the audio driver may temporarily mute or replace one of the tone channels used by the music system.
+
+---
+
+## Memory Considerations
+
+Because of the limited ROM space available on Master System cartridges, audio data is highly compressed.
+
+Optimization techniques include:
+
+- Pattern reuse
+- Short looping segments
+- Shared instrument definitions
+- Minimal metadata
+
+Music data typically occupies a small portion of the total ROM footprint.
+
+---
+
+## Timing and Synchronization
+
+Audio playback is synchronized with the system’s vertical blank interrupt.
+
+**Frame timing:**
+
+- NTSC systems: ~60 Hz
+- PAL systems: ~50 Hz
+
+Each interrupt cycle performs:
+
+- Music pattern advancement
+- Note timing updates
+- PSG register writes
+- Sound effect state updates
+
+This ensures consistent audio playback during gameplay.
+
+---
+
+## Legacy and Influence
+
+The soundtrack of Alex Kidd in Miracle World became one of the most recognizable early Sega game soundtracks.
+
+Key factors contributing to its legacy:
+
+- Memorable main theme
+- Effective use of limited PSG channels
+- Distinct musical identity for gameplay situations
+- Nostalgia among early Sega Master System players
+
+The music has since appeared in:
+
+- Retro game music compilations
+- Community remixes
+- Modern rearrangements
+- Emulated releases of the original game
