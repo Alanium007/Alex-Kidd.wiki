@@ -1,18 +1,43 @@
 # PAGE CONTENT
-* Narrative structure
-* Analysis of each level
-> * Stage 1 - 2
-> * Stage 1 - 2
-> * Stage 1 - 2
-> * Stage 1 - 2
-> * Stage 1 - 2
-> * Stage 1 - 2
+* ### [Narrative structure]()
+* ### [Analysis of each level]()
+
+  #### LEVELS
+     * Stage 1 - 2
+     * Stage 3
+     * Stage 4 - 5
+     * Stage 6
+     * Stage 7 - 2
+     * Stage 8 - 2
+     * Stage 9 - 10
+     * Stage 11
+     * Stage 12 - 13
+     * Stage 14 - 15
+     * Stage 16
+     * Stage 17
+
+> ### CHARACTERS
+>> ENEMIES
+>>>
+>> BOSSES
+
+* ### [Gameplay]()
+* ### [Control]()
+
 # NARRATIVE STRUCTURE
-***
 The game is set in the fictional kingdom of Radaxian, a world ruled by tyranny. The protagonist, Alex Kidd, is a young martial arts expert who lives on Mount Eternal, training in solitude.
 
 The story begins when Alex discovers that the peaceful kingdom of Radaxian is under the control of the evil Janken the Great, who has usurped the throne and turned the citizens to stone.
 During his journey, Alex discovers that he is actually the lost prince of Radaxian. His mission evolves from a simple adventure into a quest for identity and the restoration of righteous order.
+
+## **`Story-related characters`**
+Alex 
+King Thunder
+Saint Nurari
+Queen Patricia
+Prince Eagle
+High Stone
+Princess Lora
 
 The narrative is straightforward and typical of 1980s arcade games:
 Clear motivation: defeat the tyrant.
@@ -22,11 +47,13 @@ Revelation of the hero's lineage.
 Final battle to liberate the kingdom.
 
 # ANALYSIS OF EACH LEVEL
-***
+
 The game has 17 stages in total.
 
-STAGE 1 - 2
+## **`LEVELS`**
 
+
+**STAGE 1 - 2**
 Mt. Eternal is one of the longest levels in the game, being comprised of three distinct areas. Alex Kidd begins on the top of the mountain and must climb down; as such, the first area is a large vertical descent, with no horizontal scrolling.
 
 Once the player reaches the bottom the second part from the first area begins automatically as Alex Kidd falls on a body of water. This is the first underwater segment in the game, allowing the player to get accustomed with the swimming controls. Both of these areas have only weaker enemies aside of one single Fishman.
@@ -34,59 +61,60 @@ Once the player reaches the bottom the second part from the first area begins au
 The second area is the first motorcycle segment in the game. If the player collected enough Baum in the first area, one can buy a Sukopako Motorcycle inside the shop right at the beginning, allowing it to zip through this area with ease.
 
 
-STAGE 3
+**STAGE 3**
 
 Lake Fathom is set entirely underwater, with trickier enemies and terrain than the underwater area in the previous level. Two Tentacles appear in fixed spots in the level, blocking the player's path. By defeating the first Tentacles the player can reach a hidden path which leads into a open area where the player can collect lots of money.
 
-STAGE 4 - 5
+**STAGE 4 - 5**
 
 This level is divided into two distinct areas. The first area is a regular sidescrolling level, with lots of blue and red blocks blocking the path which the player has to dig through with punches. Saint Nurari waits at the end of this area, giving Alex Kidd a Peticopter and revealing to Alex that he is a prince from Radaxian.
 
 The second area is the first Peticopter level in the game. Various money bags are scattered in this area, along with red bricks and a few enemies. If Alex loses the Peticopter, he will fall in the lake area below.
 
-STAGE 6
+**STAGE 6**
 
 Right at the beginning of the level is a shop where the player can buy a Peticopter. This is entirely optional, as the level can still be played without it, though it is definitely helpful as it allows the player to reach the various money bags and avoid most enemies. After helping the village, the Village Elder informs Alex that his elder brother, Igul, is imprisoned in the Radaxian Castle
 
-STAGE 7
+**STAGE 7**
 
 Mt. Kave is a tricky level, featuring lots of blocks blocking the path and small lava pits which kill the player. Halfway through the player can obtain a Telepathy Ball, an indispensable item for the Janken matches, though it involves falling through a narrow passage and reaching the platform after a lava pit. If the skull box near the path is destroyed, the passage will increase, making it easier to enter. Without using the box, the player needs to either gain enough momentum before falling down or use a Psychic Wand to float to the platform. To exit the passage where the item is the player only needs to move forward to reveal the secret exit.
 
-STAGE 8
+**STAGE 8**
 
 The Blakwoods involves some tough platforming, with floating blocks over large spiked pits which the player must jump on to cross. At the beginning of the level is a shop where the player can buy a Sukopako Motorcycle; the player must be very careful when crossing the level on the motorcycle, as hitting a indestructible block will cause the player to fall on the spikes and lose a life. If the player has difficulty with the platforming, it is recommended to attempt to go as far as possible with the motorcycle, then use the Psychic Wand to proceed, going forward as fast as possible while avoiding the enemies on the way.
 
-STAGE 9 - 10
+**STAGE 9 - 10**
 
 The first area of the level involves crossing the river on the Suisui Boat. This portion works much like motorcycle segments, with the player having to jump around obstacles and fending off enemies. If the player is hit it will fall in the river, having to finish the remainder of the level underwater.
 
 The second area is a simple on-foot section. At the beginning is a shop where the player can purchase a Peticopter, making crossing the level easier. The player must be careful, however, as throughout the level are moving clouds which shoot lightning below at regular intervals.
 
-STAGE 11
+**STAGE 11**
 
 
-STAGE 12 - 13
+**STAGE 12 - 13**
 
 Radaxian City is comprised of two very short areas. The first area has a shop and involves some simple platforming, ending in the boss fight against Chokkinna. This area is expanded in the Miracle World DX remake.
 
 The second area is a Peticopter area which scrolls to the left; the whole area must be crossed on the vehicle, as losing it will cause Alex to fall on the deadly area below.
 
-STAGE 14 - 15
+**STAGE 14 - 15**
 
 In the first area of the level Alex Kidd pays a visit to High Stone, who will give Alex the Hirotta Stone and guide him to Lake Deep, but only if the player obtained the Personal Letter to the Kingdom of Nibana on Radaxian Castle; otherwise High Stone will just shoo Alex Kidd away and refuse to help, with a Ghost appearing to make him go away. The second area is a typical Sukopako Motorcycle area without any new surprises
 
-STAGE 16
+**STAGE 16**
 
 This level is one of the biggest stages in the game, featuring several hazards and enemies. Despite the number of rooms the level is mostly straightforward but no less difficult. Various rooms in the level have Flames which are either stationery or move along the floor, often in numbers, challenging the player's platforming skills.
 
 Interspersed between the rooms with enemies are various trap rooms which task the player with crossing it as fast as possible while opening the path by breaking rocks; these rooms have either poisonous gas or descending walls which block the player as a spiked ceiling descends.
 
-STAGE 17
+**STAGE 17**
 
 The lake isn't much a level as it is a playable epilogue. By diving down into the very short underwater area the player will reach a room with a door, where Alex Kidd will insert the Sun Stone Medallion and Moonlight Stone Medallion. On the room inside the player must solve the puzzle to reveal the Gold Crown, stepping on the symbols in the ground in the correct order given by the Hirotta Stone. Once the player picks the Gold Crown, the player will beat the game.
 
-CHARACTERS
-ENEMIES
+## **`CHARACTERS`**
+
+### ENEMIES
 | Sprite | Name | Description |
 |:---|:---:|:---|
 |![md_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monster%20bird.png) ![mb_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monster%20bird2.png)| [Kaicho / Monster Bird] |  All they do is fly forward, turning back when hitting a wall. |
@@ -105,8 +133,7 @@ ENEMIES
 |![f_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/flame1.png) ![f_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/flame2.png)| [Flame]  | They are completely indestructible, standing still or moving in a circular pattern, thus serving more as obstacles. They can only be destroyed if the player punches or kicks an obstacle at them. |
 |![g_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/ghost1.png) ![g_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/ghost2.png)| [Ghost] | They usually pop out of certain interrogation boxes when these are destroyed or pink skull boxes when stepped on, and begin chasing Alex Kidd. They are indestructible, so all the player can do is run away from them when they appear. |
 
-BOSSES
-
+### BOSSES
 | Sprite | Name | Description |
 |:---|:---:|:---|
 |![sh_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/stone_head1.png) ![sh_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/stone_head2.png)| [Gooseka the Slippery / "Stone-Head"] | Third henchman of Janken the Great. He is a secondary antagonist who must be defeated in Janken matches in order to progress. Gooseka appears in two locations: just prior to Alex reaching Lake Fathom, and at the Radaxian Castle.|
@@ -117,7 +144,7 @@ BOSSES
 |![jan_s](https://github.com/Alanium007/Alex-Kidd/blob/main/images/janken_s.png)| [Janken the Great / Janken / King / Emperor] | An alien invader of Radaxian and alleged kidnapper of King Thunder. During his boss fight Janken simply stands still on the same spot he is when the player enters his room, constantly shooting energy balls which travel forward in a wave pattern. The player can easily exploit a blind spot right in front of him, thus avoiding his shots while being able to safely hit him.|
 
 # GAMEPLAY
-***
+
 Alex Kidd in Miracle World is a side-scrolling 2D platform game in which the player controls Alex as he travels through a series of connected stages, each filled with enemies, obstacles, and environmental hazards. The basic objective in every stage is to reach the end while avoiding contact with enemies and dangerous elements, since Alex dies instantly from a single hit. Movement is based on walking and jumping, and the player must carefully time jumps to cross gaps, avoid traps, and land safely on platforms. 
 
 A key part of the gameplay is the interaction with the environment, as Alex can break certain blocks using his punch. These blocks may hide money, items, or secret passages, encouraging exploration and experimentation rather than simply moving forward. The money collected throughout the stages can be used in shops or hidden areas to purchase items and vehicles that temporarily change how the game plays. These include vehicles such as a motorbike or a small helicopter, which allow Alex to move faster, cross dangerous areas more easily, or reach places that would otherwise be inaccessible. 
@@ -125,7 +152,7 @@ A key part of the gameplay is the interaction with the environment, as Alex can 
 Boss encounters are another defining gameplay feature and differ greatly from traditional action-based fights. Instead of using reflexes or attack patterns, many bosses are defeated through a game of rock–paper–scissors, known as jan-ken-pon. The player must correctly predict the boss’s choices and win multiple rounds to progress, while losing results in immediate death. 
 
 # CONTROLS
-***
+
 Alex Kidd in Miracle World uses a very simple control scheme typical of mid-1980s console games, which has a directional pad and two action buttons. The directional pad is used to move Alex left and right across the screen and to control his movement while jumping, allowing the player to adjust positioning in midair. The other action button is used to punch, which is Alex’s main method of attacking enemies and interacting with the environment. In addition to movement and combat, the directional pad is used for contextual interactions, such as entering doors, activating vehicles, or selecting options during boss encounters. 
 
 ![controls](https://github.com/Alanium007/Alex-Kidd/blob/main/images/Controls.png)
