@@ -9,10 +9,16 @@ This image shows the cover of Alex Kidd Miracle World.
 # Game Manual
 Unlike the video game, the manual is not very colorful, using white as a background, black for the text and blue for the drawings.
 
-This is the cover of the manual
+This is the cover of the manual:
+
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/Portada%20Manual.png)
+
+In the first pages of the manual we have instructions on how the game works, an introduction to the story, the list of characters and the controls of the game.
 
 ![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/1.png)
-
-
-
-
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/2.png)
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/3.png)
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/4.png)
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/5.png)
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/6.png)
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/7.png)
