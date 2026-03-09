@@ -52,85 +52,50 @@ The game has 17 stages in total.
 
 ## **`LEVELS`**
 
-
-**STAGE 1 - 2**
-Mt. Eternal is one of the longest levels in the game, being comprised of three distinct areas. Alex Kidd begins on the top of the mountain and must climb down; as such, the first area is a large vertical descent, with no horizontal scrolling.
-
-Once the player reaches the bottom the second part from the first area begins automatically as Alex Kidd falls on a body of water. This is the first underwater segment in the game, allowing the player to get accustomed with the swimming controls. Both of these areas have only weaker enemies aside of one single Fishman.
-
-The second area is the first motorcycle segment in the game. If the player collected enough Baum in the first area, one can buy a Sukopako Motorcycle inside the shop right at the beginning, allowing it to zip through this area with ease.
-
-
-**STAGE 3**
-
-Lake Fathom is set entirely underwater, with trickier enemies and terrain than the underwater area in the previous level. Two Tentacles appear in fixed spots in the level, blocking the player's path. By defeating the first Tentacles the player can reach a hidden path which leads into a open area where the player can collect lots of money.
-
-**STAGE 4 - 5**
-
-This level is divided into two distinct areas. The first area is a regular sidescrolling level, with lots of blue and red blocks blocking the path which the player has to dig through with punches. Saint Nurari waits at the end of this area, giving Alex Kidd a Peticopter and revealing to Alex that he is a prince from Radaxian.
-
-The second area is the first Peticopter level in the game. Various money bags are scattered in this area, along with red bricks and a few enemies. If Alex loses the Peticopter, he will fall in the lake area below.
-
-**STAGE 6**
-
-Right at the beginning of the level is a shop where the player can buy a Peticopter. This is entirely optional, as the level can still be played without it, though it is definitely helpful as it allows the player to reach the various money bags and avoid most enemies. After helping the village, the Village Elder informs Alex that his elder brother, Igul, is imprisoned in the Radaxian Castle
-
-**STAGE 7**
-
-Mt. Kave is a tricky level, featuring lots of blocks blocking the path and small lava pits which kill the player. Halfway through the player can obtain a Telepathy Ball, an indispensable item for the Janken matches, though it involves falling through a narrow passage and reaching the platform after a lava pit. If the skull box near the path is destroyed, the passage will increase, making it easier to enter. Without using the box, the player needs to either gain enough momentum before falling down or use a Psychic Wand to float to the platform. To exit the passage where the item is the player only needs to move forward to reveal the secret exit.
-
-**STAGE 8**
-
-The Blakwoods involves some tough platforming, with floating blocks over large spiked pits which the player must jump on to cross. At the beginning of the level is a shop where the player can buy a Sukopako Motorcycle; the player must be very careful when crossing the level on the motorcycle, as hitting a indestructible block will cause the player to fall on the spikes and lose a life. If the player has difficulty with the platforming, it is recommended to attempt to go as far as possible with the motorcycle, then use the Psychic Wand to proceed, going forward as fast as possible while avoiding the enemies on the way.
-
-**STAGE 9 - 10**
-
-The first area of the level involves crossing the river on the Suisui Boat. This portion works much like motorcycle segments, with the player having to jump around obstacles and fending off enemies. If the player is hit it will fall in the river, having to finish the remainder of the level underwater.
-
-The second area is a simple on-foot section. At the beginning is a shop where the player can purchase a Peticopter, making crossing the level easier. The player must be careful, however, as throughout the level are moving clouds which shoot lightning below at regular intervals.
+| Stage | Name | Description | Characters | Shop items |
+|:---|:---:|:---|:---:|:---:|
+|**1 - 2**|Mountain Eternal|Mt. Eternal is one of the longest levels in the game, being comprised of three distinct areas. Alex Kidd begins on the top of the mountain and must climb down; as such, the first area is a large vertical descent, with no horizontal scrolling. Once the player reaches the bottom the second part from the first area begins automatically as Alex Kidd falls on a body of water. This is the first underwater segment in the game, allowing the player to get accustomed with the swimming controls. Both of these areas have only weaker enemies aside of one single Fishman. The second area is the first motorcycle segment in the game. If the player collected enough Baum in the first area, one can buy a Sukopako Motorcycle inside the shop right at the beginning, allowing it to zip through this area with ease.|ENEMIES: Kaicho, Petit Fish, Fishman, Killer Fish, Kaerun, Sasori ; BOSS: Gooseka the Slippery|Sukopako Motorcycle, Power Bracelet and Teleport Powder|
+|**3**|Lake Fathom|Lake Fathom is set entirely underwater, with trickier enemies and terrain than the underwater area in the previous level. Two Tentacles appear in fixed spots in the level, blocking the player's path. By defeating the first Tentacles the player can reach a hidden path which leads into a open area where the player can collect lots of money.|ENEMIES: Petit Fish, Killer Fish, Tentacles| NO SHOP |
+|**4 - 5**|Island of Saint Nurari|This level is divided into two distinct areas. The first area is a regular sidescrolling level, with lots of blue and red blocks blocking the path which the player has to dig through with punches. Saint Nurari waits at the end of this area, giving Alex Kidd a Peticopter and revealing to Alex that he is a prince from Radaxian. The second area is the first Peticopter level in the game. Various money bags are scattered in this area, along with red bricks and a few enemies. If Alex loses the Peticopter, he will fall in the lake area below.|ENEMIES: Kaicho, Fly Fish, Petit Fish, Killer Fish, Sasori| NO SHOP |
+|**6**|Right at the beginning of the level is a shop where the player can buy a Peticopter. This is entirely optional, as the level can still be played without it, though it is definitely helpful as it allows the player to reach the various money bags and avoid most enemies. After helping the village, the Village Elder informs Alex that his elder brother, Igul, is imprisoned in the Radaxian Castle.|ENEMIES: ; BOSS: |  |
+|**7**|Mt. Kave is a tricky level, featuring lots of blocks blocking the path and small lava pits which kill the player. Halfway through the player can obtain a Telepathy Ball, an indispensable item for the Janken matches, though it involves falling through a narrow passage and reaching the platform after a lava pit. If the skull box near the path is destroyed, the passage will increase, making it easier to enter. Without using the box, the player needs to either gain enough momentum before falling down or use a Psychic Wand to float to the platform. To exit the passage where the item is the player only needs to move forward to reveal the secret exit.|ENEMIES: ; BOSS: |  |
+|**8**|The Blakwoods involves some tough platforming, with floating blocks over large spiked pits which the player must jump on to cross. At the beginning of the level is a shop where the player can buy a Sukopako Motorcycle; the player must be very careful when crossing the level on the motorcycle, as hitting a indestructible block will cause the player to fall on the spikes and lose a life. If the player has difficulty with the platforming, it is recommended to attempt to go as far as possible with the motorcycle, then use the Psychic Wand to proceed, going forward as fast as possible while avoiding the enemies on the way.|ENEMIES: ; BOSS: |  |
+|**9 - 10**|The first area of the level involves crossing the river on the Suisui Boat. This portion works much like motorcycle segments, with the player having to jump around obstacles and fending off enemies. If the player is hit it will fall in the river, having to finish the remainder of the level underwater. The second area is a simple on-foot section. At the beginning is a shop where the player can purchase a Peticopter, making crossing the level easier. The player must be careful, however, as throughout the level are moving clouds which shoot lightning below at regular intervals.|ENEMIES: ; BOSS: |  |
+|**11**|The description is pretty long, you can find the all the details of the level after this table or clickin here.|
+|**12 - 13**|Radaxian City is comprised of two very short areas. The first area has a shop and involves some simple platforming, ending in the boss fight against Chokkinna. The second area is a Peticopter area which scrolls to the left; the whole area must be crossed on the vehicle, as losing it will cause Alex to fall on the deadly area below.|ENEMIES: ; BOSS: |  |
+|**14 - 15**|In the first area of the level Alex Kidd pays a visit to High Stone, who will give Alex the Hirotta Stone and guide him to Lake Deep, but only if the player obtained the Personal Letter to the Kingdom of Nibana on Radaxian Castle; otherwise High Stone will just shoo Alex Kidd away and refuse to help, with a Ghost appearing to make him go away. The second area is a typical Sukopako Motorcycle area without any new surprises.|ENEMIES: ; BOSS: |  |
+|**16**|This level is one of the biggest stages in the game, featuring several hazards and enemies. Despite the number of rooms the level is mostly straightforward but no less difficult. Various rooms in the level have Flames which are either stationery or move along the floor, often in numbers, challenging the player's platforming skills. Interspersed between the rooms with enemies are various trap rooms which task the player with crossing it as fast as possible while opening the path by breaking rocks; these rooms have either poisonous gas or descending walls which block the player as a spiked ceiling descends.|ENEMIES: ; BOSS: |  |
+|**17**|The lake isn't much a level as it is a playable epilogue. By diving down into the very short underwater area the player will reach a room with a door, where Alex Kidd will insert the Sun Stone Medallion and Moonlight Stone Medallion. On the room inside the player must solve the puzzle to reveal the Gold Crown, stepping on the symbols in the ground in the correct order given by the Hirotta Stone. Once the player picks the Gold Crown, the player will beat the game.|ENEMIES: |  |
 
 **STAGE 11**
-The Radaxian Castle is the largest stage so far, and by far the most complex. Only the Janken's Castle (later in the game) is more expansive.
+The Radaxian Castle is the largest stage so far, and by far the most complex. Only the Janken's Castle (later in the game) is more expansive. Unlike previous levels, which are all horizontal- or vertical-scrolling, this stage scrolls in all four directions and can be traversed in all directions. Alex must travel through almost all rooms in order to complete the level.
 
-Unlike previous levels, which are all horizontal- or vertical-scrolling, this stage scrolls in all four directions and can be traversed in all directions. Alex must travel through almost all rooms in order to complete the level.
+Alex enters the first room through the main gate and is immediately greeted by falling spikes. He has two choices here: If quick, Alex can run underneath the spikes before they fall, but the player must make sure to jump over the pink skull box to prevent the appearance of Ghosts. Alternatively, the player can wait until the spikes have fallen, and jump between them. The ladder up leads to the next room.
 
-Alex enters the first room through the main gate and is immediately greeted by falling spikes. He has two choices here: If quick, Alex can run underneath the spikes before they fall, but make sure to jump over the pink skull box to prevent the appearance of Ghosts. Alternatively, the player can wait until the spikes have fallen, and jump between them. Then follow the ladder up to the next room.
+The second room contains a Derobat and a Flame, along with two large block structures in "T" and "A" shapes, the leader leads to the next room. The third room consists of a stepped walkway with two gaps halfway along, a Kaerun jumping on one of the blocks, and spikes top and bottom. Alex must climb the steps, jump the gaps, and exit to the right of the screen.
 
-The second room contains a Derobat and a Flame, along with two large block structures in "T" and "A" shapes. The third room consists of a stepped walkway with two gaps halfway along, a Kaerun jumping on one of the blocks, and spikes top and bottom. Alex must climb the steps, jump the gaps (punching the frog while airborne), and exit to the right of the screen.
-
-The fourth room contains three exits, excluding the entrance. A path to the right leads to a tricky route to an Extra Life, jumping over two Flames. A pit in the centre of the floor leads to the room with the Personal Letter to the Kingdom of Nibana. To the bottom right, past two bats and a Sasori.
+The fourth room contains three exits, excluding the entrance. A path to the right leads to a tricky route to an Extra Life, jumping over two Flames. A pit in the centre of the floor leads to the room with the Personal Letter to the Kingdom of Nibana. The bottom room has two bats and a Sasori, the player must go trought this room in order to go the next room, beyond this point there is no return.
 
 Down the ladder leads to a room with lots of blocks to the right, two pink skull boxes, a Flame and a scorpion. The player has to be careful when going to the left, because the ground will disappear from beneath Alex's feet. On the top right, through the breakable blocks it can be found tje next room. Through another large array of breakable blocks will lead to a ladder. Down the ladder is a "?" box containing a Ghost. Up the ladder is the room containing Egle.
 
-In the jail, where Egle is being held prisoner, is a selection of pink boxes with symbols on them (Fish, Waves, Star). Climb up and punch the Fish, then the Waves. This will release Egle, who will instruct Alex to collect the Personal Letter and proceed to the Kingdom of Nibana to find the Moonlight Stone Medallion. Following this, go back down the ladder and across to the left, back the previous way. This time, on reaching the room with the two pink skull boxes, go down the ladder at the bottom.
+In the jail, where Egle is being held prisoner, is a selection of pink boxes with symbols on them (Fish, Waves, Star). The player has to climb up and punch the Fish, then the Waves. This will release Egle, who will instruct Alex to collect the Personal Letter and proceed to the Kingdom of Nibana to find the Moonlight Stone Medallion. Following this, the player has to go back down the ladder and across to the left, back the previous way. This time, on reaching the room with the two pink skull boxes, Alex goes down the ladder at the bottom.
 
-Now Alex is in a room with three moving Flames. Simply jump from ledge to ledge and exit to the left. This leads to another room with Flames, but this time with ladders. Climb and jump between ladders to reach the top-right corner ladder. Climb up and into the room with the letter. Then climb the steps to retrieve the letter and exit the way you came in.
+Now Alex is in a room with three moving Flames. He simply jump from ledge to ledge and exit to the left. This leads to another room with Flames, but this time with ladders. The player has to climb and jump between ladders to reach the top-right corner ladder, subsequently climb up and into the room with the letter,in the end climb the steps to retrieve the letter and exit the way you came in.
 
-This time, head for the down-ladder at the bottom-left. Climb down into the next room. Head right, and drop down through the gaps in the blocks. The player can go left here by sliding under the bottom-left-most block, but the next room only contains a Telepathy Ball which the player should already have from Mt. Kave. Head right from here.
+This time, the player heads for the down-ladder at the bottom-left, climb down into the next room. Head right, and drop down through the gaps in the blocks. The player can go left here by sliding under the bottom-left-most block, but the next room only contains a Telepathy Ball which the player should already have from Mt. Kave. Head right from here.
 
 The next room contains three spike blocks and a pink skull block. Run under the spikes, jump over the skull and quickly break the blocks to the right to continue. If too slow, the player will have to go back a room, and then try again. Exit this room to the right.
 
-This room contains three moving Flames. With careful timing, Alex can evade the three Flames and reach the ladder at the top. Simply stay close enough to make it up the ladder before it gets Alex. The up-ladder leads to the second battle with Gooseka the Slippery.
+This room contains three moving Flames. With careful timing, Alex can evade the three Flames and reach the ladder at the top. The player simply has to stay close enough to make it up the ladder before it gets Alex. The up-ladder leads to the second battle with Gooseka the Slippery.
 
-**STAGE 12 - 13**
 
-Radaxian City is comprised of two very short areas. The first area has a shop and involves some simple platforming, ending in the boss fight against Chokkinna. This area is expanded in the Miracle World DX remake.
 
-The second area is a Peticopter area which scrolls to the left; the whole area must be crossed on the vehicle, as losing it will cause Alex to fall on the deadly area below.
 
-**STAGE 14 - 15**
 
-In the first area of the level Alex Kidd pays a visit to High Stone, who will give Alex the Hirotta Stone and guide him to Lake Deep, but only if the player obtained the Personal Letter to the Kingdom of Nibana on Radaxian Castle; otherwise High Stone will just shoo Alex Kidd away and refuse to help, with a Ghost appearing to make him go away. The second area is a typical Sukopako Motorcycle area without any new surprises
 
-**STAGE 16**
 
-This level is one of the biggest stages in the game, featuring several hazards and enemies. Despite the number of rooms the level is mostly straightforward but no less difficult. Various rooms in the level have Flames which are either stationery or move along the floor, often in numbers, challenging the player's platforming skills.
 
-Interspersed between the rooms with enemies are various trap rooms which task the player with crossing it as fast as possible while opening the path by breaking rocks; these rooms have either poisonous gas or descending walls which block the player as a spiked ceiling descends.
 
-**STAGE 17**
-
-The lake isn't much a level as it is a playable epilogue. By diving down into the very short underwater area the player will reach a room with a door, where Alex Kidd will insert the Sun Stone Medallion and Moonlight Stone Medallion. On the room inside the player must solve the puzzle to reveal the Gold Crown, stepping on the symbols in the ground in the correct order given by the Hirotta Stone. Once the player picks the Gold Crown, the player will beat the game.
 
 ## **`CHARACTERS`**
 
