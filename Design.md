@@ -90,7 +90,27 @@ The first area of the level involves crossing the river on the Suisui Boat. This
 The second area is a simple on-foot section. At the beginning is a shop where the player can purchase a Peticopter, making crossing the level easier. The player must be careful, however, as throughout the level are moving clouds which shoot lightning below at regular intervals.
 
 **STAGE 11**
+The Radaxian Castle is the largest stage so far, and by far the most complex. Only the Janken's Castle (later in the game) is more expansive.
 
+Unlike previous levels, which are all horizontal- or vertical-scrolling, this stage scrolls in all four directions and can be traversed in all directions. Alex must travel through almost all rooms in order to complete the level.
+
+Alex enters the first room through the main gate and is immediately greeted by falling spikes. He has two choices here: If quick, Alex can run underneath the spikes before they fall, but make sure to jump over the pink skull box to prevent the appearance of Ghosts. Alternatively, the player can wait until the spikes have fallen, and jump between them. Then follow the ladder up to the next room.
+
+The second room contains a Derobat and a Flame, along with two large block structures in "T" and "A" shapes. The third room consists of a stepped walkway with two gaps halfway along, a Kaerun jumping on one of the blocks, and spikes top and bottom. Alex must climb the steps, jump the gaps (punching the frog while airborne), and exit to the right of the screen.
+
+The fourth room contains three exits, excluding the entrance. A path to the right leads to a tricky route to an Extra Life, jumping over two Flames. A pit in the centre of the floor leads to the room with the Personal Letter to the Kingdom of Nibana. To the bottom right, past two bats and a Sasori.
+
+Down the ladder leads to a room with lots of blocks to the right, two pink skull boxes, a Flame and a scorpion. The player has to be careful when going to the left, because the ground will disappear from beneath Alex's feet. On the top right, through the breakable blocks it can be found tje next room. Through another large array of breakable blocks will lead to a ladder. Down the ladder is a "?" box containing a Ghost. Up the ladder is the room containing Egle.
+
+In the jail, where Egle is being held prisoner, is a selection of pink boxes with symbols on them (Fish, Waves, Star). Climb up and punch the Fish, then the Waves. This will release Egle, who will instruct Alex to collect the Personal Letter and proceed to the Kingdom of Nibana to find the Moonlight Stone Medallion. Following this, go back down the ladder and across to the left, back the previous way. This time, on reaching the room with the two pink skull boxes, go down the ladder at the bottom.
+
+Now Alex is in a room with three moving Flames. Simply jump from ledge to ledge and exit to the left. This leads to another room with Flames, but this time with ladders. Climb and jump between ladders to reach the top-right corner ladder. Climb up and into the room with the letter. Then climb the steps to retrieve the letter and exit the way you came in.
+
+This time, head for the down-ladder at the bottom-left. Climb down into the next room. Head right, and drop down through the gaps in the blocks. The player can go left here by sliding under the bottom-left-most block, but the next room only contains a Telepathy Ball which the player should already have from Mt. Kave. Head right from here.
+
+The next room contains three spike blocks and a pink skull block. Run under the spikes, jump over the skull and quickly break the blocks to the right to continue. If too slow, the player will have to go back a room, and then try again. Exit this room to the right.
+
+This room contains three moving Flames. With careful timing, Alex can evade the three Flames and reach the ladder at the top. Simply stay close enough to make it up the ladder before it gets Alex. The up-ladder leads to the second battle with Gooseka the Slippery.
 
 **STAGE 12 - 13**
 
