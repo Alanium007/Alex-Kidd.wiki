@@ -54,8 +54,20 @@ On the final pages you have a table to record the scores.
 # Sprites
 We used the website [Spriters Resource](https://www.spriters-resource.com/master_system/alexkiddmw/) to get the sprites
 
-### Characters
+## Characters
+
+### Alex Kidd
 [Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/10911.png) to see Alex Kidd assets
+
+## Enemies
+
+### Bosses
+[Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/51709.png) to see bosses assets
+
+### Enemies
+[Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/35938.png) to see enemies assets
+
+
 
 
 
