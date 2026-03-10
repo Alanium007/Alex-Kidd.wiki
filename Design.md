@@ -35,24 +35,25 @@ During his journey, Alex discovers that he is actually the lost prince of Radaxi
 ## **`Story-related characters`**
 |Spirte|Name|Description|
 |:---:|:---:|:---|
-||Alex|An orphan who lives alone on Mountain Eternal, on the planet Aries, where he has trained by Saint Nurari the Shellcore technique.|
-||King Thunder|King of Radaxian, when Janken the Great invaded Radaxian, it was believed he was kidnapped by Janken. Later, it is discovered that he was alive on the planet Paperock. Alex goes to rescue him, but he confesses that he was there of his own free will.|
-||Saint Nurari|A hermit who lives on an island in Lake Fathom, Alex's foster father and mentor, he taught him the way of Shellcore techniques.|
-||Queen Patricia|Queen of Radaxian. When Janken the Great invades Radaxian, it is initially thought that Patricia had been kidnapped by him, although it is later revealed that she was being kept safe from the start.|
-||Prince Egle|Alex Kidd's twin brother and temporary ruler of Radaxian, until King Thunder's return.|
-||High Stone|He is the King of the Kingdom of Nibana who lives in his castle even after the invasion of Janken the Great.|
-||Princess Lora|Princess of Radaxian and wife of Prince Egle. In the events of the game, she is imprisoned in Janken the Great's castle by him after he invades the planet Aries.|
-||Janken the Great|Emperor of the planet Janbarik. He invaded the planet Aries along with his subjects: Gooseka, Chokkina, and Parplin. Suspected kidnapper of King Thunder.|
+|![alex](https://github.com/Alanium007/Alex-Kidd/blob/main/images/alex.png)|Alex|An orphan who lives alone on Mountain Eternal, on the planet Aries, where he has trained by Saint Nurari the Shellcore technique.|
+|![king](https://github.com/Alanium007/Alex-Kidd/blob/main/images/rey.png)|King Thunder|King of Radaxian, when Janken the Great invaded Radaxian, it was believed he was kidnapped by Janken. Later, it is discovered that he was alive on the planet Paperock. Alex goes to rescue him, but he confesses that he was there of his own free will.|
+|![saint](https://github.com/Alanium007/Alex-Kidd/blob/main/images/santo.png)|Saint Nurari|A hermit who lives on an island in Lake Fathom, Alex's foster father and mentor, he taught him the way of Shellcore techniques.|
+|Only mentioned|Queen Patricia|Queen of Radaxian. When Janken the Great invades Radaxian, it is initially thought that Patricia had been kidnapped by him, although it is later revealed that she was being kept safe from the start.|
+|![egle](https://github.com/Alanium007/Alex-Kidd/blob/main/images/egle.png)|Prince Egle|Alex Kidd's twin brother and temporary ruler of Radaxian, until King Thunder's return.|
+|![stone](https://github.com/Alanium007/Alex-Kidd/blob/main/images/stone.png)|High Stone|He is the King of the Kingdom of Nibana who lives in his castle even after the invasion of Janken the Great.|
+|![princess](https://github.com/Alanium007/Alex-Kidd/blob/main/images/princesa.png)|Princess Lora|Princess of Radaxian and wife of Prince Egle. In the events of the game, she is imprisoned in Janken the Great's castle by him after he invades the planet Aries.|
+|![janken](https://github.com/Alanium007/Alex-Kidd/blob/main/images/janken_s.png)|Janken the Great|Emperor of the planet Janbarik. He invaded the planet Aries along with his subjects: Gooseka, Chokkina, and Parplin. Suspected kidnapper of King Thunder.|
 
 ## **`Key items`**
 In the game, you can find five key objects to advance in the story.
 
 |Sprite|Name|Description|
 |:---:|:---:|:---|
-||Sun & Moonlight Stone Medallions|Medallions that must be used in order to open the door in Lake Deep, where the Gold Crown is located.|
-||Gold Crown|Crown of the ruler of Radaixan|
-||Hirotta Stone|It is obtained by giving the personal letter; it contains the information to obtain the Gold Crown.|
-||Personal letter to the kingdom of Nibana|It is obtained after rescuing Egle|
+|![sun](https://github.com/Alanium007/Alex-Kidd/blob/main/images/medallon_luna.png) ![moon](https://github.com/Alanium007/Alex-Kidd/blob/main/images/medallon_sol.png)|Sun & Moonlight Stone Medallions|Medallions that must be used in order to open the door in Lake Deep, where the Gold Crown is located.|
+|![crown](https://github.com/Alanium007/Alex-Kidd/blob/main/images/corona.png)|Gold Crown|Crown of the ruler of Radaixan|
+|![stone](https://github.com/Alanium007/Alex-Kidd/blob/main/images/piedra.png)|Hirotta Stone|It is obtained by giving the personal letter; it contains the information to obtain the Gold Crown.|
+|![letter](https://github.com/Alanium007/Alex-Kidd/blob/main/images/carta.png)
+|Personal letter to the kingdom of Nibana|It is obtained after rescuing Egle|
 
 # Analysis of each level
 
@@ -61,9 +62,9 @@ The game has 17 stages in total.
 ## **`Levels`**
 
 ### **Stage 1 - 2 | Mountain Eternal**
-Mt. Eternal is one of the longest levels in the game, being comprised of three distinct areas. Alex Kidd begins on the top of the mountain and must climb down; as such, the first area is a large vertical descent, with no horizontal scrolling. Once the player reaches the bottom the second part from the first area begins automatically as Alex Kidd falls on a body of water. This is the first underwater segment in the game, allowing the player to get accustomed with the swimming controls. Both of these areas have only weaker enemies aside of one single Fishman. 
+Mt. Eternal is among the longest stages in the game and is divided into three separate sections. Alex Kidd starts at the summit of the mountain and must descend to reach the end. The first section consists of a large vertical drop without any horizontal scrolling. When the player reaches the bottom, the second part of this section begins automatically as Alex Kidd falls into a body of water. This moment introduces the first underwater segment of the game, giving players the opportunity to become familiar with the swimming mechanics. In these areas, most enemies are relatively weak, with the exception of a single Fishman.
 
-The second area is the first motorcycle segment in the game. If the player collected enough Baum in the first area, one can buy a Sukopako Motorcycle inside the shop right at the beginning, allowing it to zip through this area with ease.
+The following section features the first motorcycle segment in the game. If the player has gathered enough Baum during the earlier section, they can purchase a Sukopako Motorcycle from the shop located at the start, which allows them to move through this part of the level much more easily.
 
 | ENEMIES | BOSS | SHOP |
 |:---:|:---:|:---:|
@@ -71,42 +72,46 @@ The second area is the first motorcycle segment in the game. If the player colle
 
 ### **Stage 3 | Lake Fathom**
 
-Lake Fathom is set entirely underwater, with trickier enemies and terrain than the underwater area in the previous level. Two Tentacles appear in fixed spots in the level, blocking the player's path. By defeating the first Tentacles the player can reach a hidden path which leads into a open area where the player can collect lots of money.
+Lake Fathom takes place entirely underwater and features more challenging enemies and terrain compared to the underwater section of the previous level. Two Tentacles appear at fixed positions within the stage, blocking the player’s path. By defeating the first Tentacle, the player can access a hidden route that leads to an open area where a large amount of money can be collected.
 
 | ENEMIES |
 |:---:|
 |Petit Fish, Killer Fish, Tentacles|
 
 ### **Stage 4 - 5 | Island of Saint Nurari** 
-This level is divided into two distinct areas. The first area is a regular sidescrolling level, with lots of blue and red blocks blocking the path which the player has to dig through with punches. Saint Nurari waits at the end of this area, giving Alex Kidd a Peticopter and revealing to Alex that he is a prince from Radaxian. The second area is the first Peticopter level in the game. Various money bags are scattered in this area, along with red bricks and a few enemies. If Alex loses the Peticopter, he will fall in the lake area below.
+This level is divided into two distinct sections. The first section is a standard side-scrolling area, where numerous blue and red blocks obstruct the path, requiring the player to break through them using punches. At the end of this section, Saint Nurari appears, giving Alex Kidd a Peticopter and revealing that Alex is a prince from Radaxian.
+
+The second section introduces the first Peticopter stage in the game. Several money bags are scattered throughout the area, along with red bricks and a few enemies. If Alex loses the Peticopter, the character will fall into the lake area below.
 
 | ENEMIES |
 |:---:|
 |Kaicho, Fly Fish, Petit Fish, Killer Fish, Sasori|
 
 ### **Stage 6 | Village of Namui**
-Right at the beginning of the level is a shop where the player can buy a Peticopter. This is entirely optional, as the level can still be played without it, though it is definitely helpful as it allows the player to reach the various money bags and avoid most enemies. After helping the village, the Village Elder informs Alex that his elder brother, Igul, is imprisoned in the Radaxian Castle.
+At the very beginning of the level there is a shop where the player can purchase a Peticopter. This is optional, since the level can still be completed without it; however, it is very useful as it allows the player to reach several money bags and avoid most enemies. After helping the village, the Village Elder informs Alex that his older brother, Igul, is being held prisoner in Radaxian Castle.
 
 | ENEMIES | BOSS | SHOP |
 |:---:|:---:|:---:|
 |Kaicho, Sasori, Daruman|Ox|Peticopter, Magic Capsule A and 1UP|
 
 ### **Stage 7 | Mountain Kave**
-Mt. Kave is a tricky level, featuring lots of blocks blocking the path and small lava pits which kill the player. Halfway through the player can obtain a Telepathy Ball, an indispensable item for the Janken matches, though it involves falling through a narrow passage and reaching the platform after a lava pit. If the skull box near the path is destroyed, the passage will increase, making it easier to enter. Without using the box, the player needs to either gain enough momentum before falling down or use a Psychic Wand to float to the platform. To exit the passage where the item is the player only needs to move forward to reveal the secret exit.
+Mt. Kave is a challenging level that features numerous blocks obstructing the path and several small lava pits that can defeat the player. About halfway through the stage, the player can obtain a Telepathy Ball, an essential item for the Janken matches. However, reaching it requires falling through a narrow passage and landing on a platform located beyond a lava pit. If the skull box near the path is destroyed, the opening of the passage becomes wider, making it easier to enter. Without using the box, the player must either build enough momentum before falling or use a Psychic Wand to float toward the platform. To leave the passage where the item is located, the player simply needs to move forward to reveal the hidden exit.
 
 | ENEMIES | BOSS |
 |:---:|:---:|
 |Sasori, Rolling Rock, Derobat, Flame|Chokkinna the Sly|
 
 ### **Stage 8 | The Blakwoods**
-The Blakwoods involves some tough platforming, with floating blocks over large spiked pits which the player must jump on to cross. At the beginning of the level is a shop where the player can buy a Sukopako Motorcycle; the player must be very careful when crossing the level on the motorcycle, as hitting a indestructible block will cause the player to fall on the spikes and lose a life. If the player has difficulty with the platforming, it is recommended to attempt to go as far as possible with the motorcycle, then use the Psychic Wand to proceed, going forward as fast as possible while avoiding the enemies on the way.
+The Blakwoods features difficult platforming sections, with floating blocks positioned above large pits filled with spikes that the player must jump across to progress. At the start of the level there is a shop where the player can purchase a Sukopako Motorcycle. While using the motorcycle, the player must be very careful, as colliding with an indestructible block will cause the character to fall onto the spikes and lose a life. If the platforming proves challenging, a useful strategy is to travel as far as possible with the motorcycle and then use the Psychic Wand to continue, moving forward quickly while avoiding enemies along the way.
 
 | ENEMIES | BOSS | SHOP |
 |:---:|:---:|:---:|
 |Sasori, Derobat, Tekkochan|Grizzly Bear|Sukopako Motorcycle, Magic Capsule A and Psychic Wand|
 
 ### **Stage 9 - 10 | Bingoo Lowland**
-The first area of the level involves crossing the river on the Suisui Boat. This portion works much like motorcycle segments, with the player having to jump around obstacles and fending off enemies. If the player is hit it will fall in the river, having to finish the remainder of the level underwater. The second area is a simple on-foot section. At the beginning is a shop where the player can purchase a Peticopter, making crossing the level easier. The player must be careful, however, as throughout the level are moving clouds which shoot lightning below at regular intervals.
+The first section of the level requires the player to cross the river using the Suisui Boat. This part functions similarly to the motorcycle segments, as the player must jump over obstacles and avoid or defeat enemies along the way. If the player is hit, the character will fall into the river and must complete the rest of the section underwater.
+
+The second section is a straightforward on-foot area. At the beginning, there is a shop where the player can purchase a Peticopter, which makes progressing through the level easier. However, the player must remain cautious, as moving clouds appear throughout the stage and periodically shoot lightning downward.
 
 | ENEMIES | BOSS | SHOP |
 |:---:|:---:|:---:|
@@ -138,28 +143,28 @@ This room contains three moving Flames. With careful timing, Alex can evade the 
 |Sasori, Kaerun, Derobat, Flame|Gooseka the Slippery|
 
 ### **Stage 12 - 13 | Radaxian City**
-Radaxian City is comprised of two very short areas. The first area has a shop and involves some simple platforming, ending in the boss fight against Chokkinna. The second area is a Peticopter area which scrolls to the left; the whole area must be crossed on the vehicle, as losing it will cause Alex to fall on the deadly area below.
+Radaxian City consists of two very short sections. The first section contains a shop and features some simple platforming, ending with a boss battle against Chokkinna. The second section is a Peticopter segment that scrolls to the left. The entire area must be crossed using the vehicle, as losing it will cause Alex to fall into the deadly area below.
 
 | ENEMIES | BOSS | SHOP |
 |:---:|:---:|:---:|
 |Sasori, Daruman, Kaicho, Flame|Chokkinna the Sly|Magic Capsule A, Magic Capsule B and 1UP|
 
 ### **Stage 14 - 15 | Kindom of Nibana**
-In the first area of the level Alex Kidd pays a visit to High Stone, who will give Alex the Hirotta Stone and guide him to Lake Deep, but only if the player obtained the Personal Letter to the Kingdom of Nibana on Radaxian Castle; otherwise High Stone will just shoo Alex Kidd away and refuse to help, with a Ghost appearing to make him go away. The second area is a typical Sukopako Motorcycle area without any new surprises.
+In the first section of the level, Alex Kidd visits High Stone, who gives Alex the Hirotta Stone and directs him to Lake Deep, but only if the player previously obtained the Personal Letter to the Kingdom of Nibana in Radaxian Castle. If the player does not have the letter, High Stone refuses to help and sends Alex Kidd away, with a Ghost appearing to force him to leave. The second section is a standard Sukopako Motorcycle segment without any new mechanics or surprises.
 
 | ENEMIES | BOSS | SHOP |
 |:---:|:---:|:---:|
 |Sasori, Kaerun|Parplin the Pursuer|Sukopako Motorcycle, Power Bracelet and Psychic Wand|
 
 ### **Stage 16 | Janken's Castle**
-This level is one of the biggest stages in the game, featuring several hazards and enemies. Despite the number of rooms the level is mostly straightforward but no less difficult. Various rooms in the level have Flames which are either stationery or move along the floor, often in numbers, challenging the player's platforming skills. Interspersed between the rooms with enemies are various trap rooms which task the player with crossing it as fast as possible while opening the path by breaking rocks; these rooms have either poisonous gas or descending walls which block the player as a spiked ceiling descends.
+This level is one of the largest stages in the game, featuring numerous hazards and enemies. Despite the many rooms, the stage is mostly linear, though still challenging. Several rooms contain Flames, which can be stationary or move along the floor, often appearing in groups that test the player’s platforming abilities. Between the enemy-filled rooms are various trap rooms that require the player to move quickly while clearing the path by breaking rocks. These rooms may contain poisonous gas or descending walls that block progress as a spiked ceiling lowers toward the player.
 
 | ENEMIES | BOSS |
 |:---:|:---:|
 |Derobat, Sasori, Kaerun, Rolling Rock, Flame|Janken the Great|
 
 ### **Stage 17 | Lake Deep**
-The lake isn't much a level as it is a playable epilogue. By diving down into the very short underwater area the player will reach a room with a door, where Alex Kidd will insert the Sun Stone Medallion and Moonlight Stone Medallion. On the room inside the player must solve the puzzle to reveal the Gold Crown, stepping on the symbols in the ground in the correct order given by the Hirotta Stone. Once the player picks the Gold Crown, the player will beat the game.
+The lake functions less as a level and more as a playable epilogue. By diving into the short underwater area, the player reaches a room with a door where Alex Kidd places the Sun Stone Medallion and Moonlight Stone Medallion. Inside the room, the player must solve a puzzle by stepping on the ground symbols in the correct order, as indicated by the Hirotta Stone, to reveal the Gold Crown. Once the player obtains the Gold Crown, the game is completed.
 
 | ENEMIES |
 |:---:|
@@ -201,14 +206,14 @@ The lake isn't much a level as it is a playable epilogue. By diving down into th
 ## **`Shop items / Power Ups `**
 |Sprite|Name|Price (Baums*)|Description|
 |:---:|:---:|:---:|:---|
-||Teleport Powder|100U|This magic powder makes you invisible to the enemy. So you can maneuver right through them. But remember: Its magic only lasts a short time.|
-||The Power Bracelet|100U|Use this bracelet to create "The Shocking Waves of Destruction," a powerful ancient trick in the art of Shellcore. NOTE: The bracelet will disappear when you lose a life or when you enter a new location. Also, the bracelet can't be used in the water.|
-||Alex Kidd / 1UP|500U|You can actually buy yourself another life.|
-||The Cane of Flight|120U|This cane give you so much psychic power that you can actually fly for a limited amount of time.|
-||The Magic Capsule A|100U|When you need help badly, throw this capsule and eight of your friends will magically appear.|
-||The Magic Capsule B|120U|Throw this capsule, and a barrier will surround you to protect you from enemies.|
-||Sukopako Motorcycle|200U|Not only is it fast. It can also break rocks. But it can't go in water. And it can't go in reverse.|
-||Peticopter|200U|It's like a helicopter that's equippped with a missile.|
+|![teleport](https://github.com/Alanium007/Alex-Kidd/blob/main/images/teleport.png)|Teleport Powder|100U|This magic powder makes you invisible to the enemy. So you can maneuver right through them. But remember: Its magic only lasts a short time.|
+|![bracalet](https://github.com/Alanium007/Alex-Kidd/blob/main/images/barcalete.png)|The Power Bracelet|100U|Use this bracelet to create "The Shocking Waves of Destruction," a powerful ancient trick in the art of Shellcore. NOTE: The bracelet will disappear when you lose a life or when you enter a new location. Also, the bracelet can't be used in the water.|
+|![1up](https://github.com/Alanium007/Alex-Kidd/blob/main/images/vida.png)|Alex Kidd / 1UP|500U|You can actually buy yourself another life.|
+|![cane](https://github.com/Alanium007/Alex-Kidd/blob/main/images/baston.png)|The Cane of Flight|120U|This cane give you so much psychic power that you can actually fly for a limited amount of time.|
+|![capA](https://github.com/Alanium007/Alex-Kidd/blob/main/images/orbe1.png)|The Magic Capsule A|100U|When you need help badly, throw this capsule and eight of your friends will magically appear.|
+|![capB](https://github.com/Alanium007/Alex-Kidd/blob/main/images/orbeb.png)|The Magic Capsule B|120U|Throw this capsule, and a barrier will surround you to protect you from enemies.|
+|![moto](https://github.com/Alanium007/Alex-Kidd/blob/main/images/moto.png)|Sukopako Motorcycle|200U|Not only is it fast. It can also break rocks. But it can't go in water. And it can't go in reverse.|
+|![peticopter](https://github.com/Alanium007/Alex-Kidd/blob/main/images/helicoptero.png)|Peticopter|200U|It's like a helicopter that's equippped with a missile.|
 
 *Baums = the actual currency of the planets Aries and Janbarik (Paperock).
 
@@ -224,11 +229,11 @@ Throughout the game, you can find different boxes which have different symbols a
 
 |Sprite|Description|
 |:---:|:---|
-||It contains money bags; the small one contains 10U and the large one contains 20U.|
-||They can touch three different objects: the power bracelet, 1UP, or a ghost.|
-||It will make a ghost appear.|
-||It contains an important object or an alternative path.|
-||It causes the ghosts to stop following Alex.|
+|![caja](https://github.com/Alanium007/Alex-Kidd/blob/main/images/cajadinero.png) ![big](https://github.com/Alanium007/Alex-Kidd/blob/main/images/grande.png) ![little](https://github.com/Alanium007/Alex-Kidd/blob/main/images/peque%C3%B1o.png)|It contains money bags; the small one contains 10U and the large one contains 20U.|
+|![?](https://github.com/Alanium007/Alex-Kidd/blob/main/images/interrogante.png)|They can touch three different objects: the power bracelet, 1UP, or a ghost.|
+|![ghost1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/fantasma.png)|It will make a ghost appear.|
+|![important](https://github.com/Alanium007/Alex-Kidd/blob/main/images/objetos%20importantes.png)|It contains an important object or an alternative path.|
+|![ghost2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/calaverarosa.png)|It causes the ghosts to stop following Alex.|
 
 # Controls
 Alex Kidd in Miracle World uses a very simple control scheme typical of mid-1980s console games, which has a directional pad and two action buttons. The directional pad is used to move Alex left and right across the screen and to control his movement while jumping, allowing the player to adjust positioning in midair. The other action button is used to punch, which is Alex’s main method of attacking enemies and interacting with the environment. In addition to movement and combat, the directional pad is used for contextual interactions, such as entering doors, activating vehicles, or selecting options during boss encounters. 
