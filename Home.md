@@ -1,6 +1,6 @@
 # Macacos Project 1: Alex Kidd
 
-![](https://github.com/Alanium007/Alex-Kidd/blob/main/images/alexkidd-title.gif)
+![titulo](https://github.com/Alanium007/Alex-Kidd/blob/main/images/alexkidd-title.gif)
 
 ***
 
