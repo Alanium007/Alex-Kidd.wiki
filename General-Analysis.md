@@ -5,12 +5,12 @@ Alex Kidd in Miracle World is mainly a 2D action-platform game. The player moves
 
 # Similar games
 
-Super Mario Bros (1985)
+## Super Mario Bros (1985)
 
 Released in 1985 for the Nintendo Entertainment System by Nintendo, Super Mario Bros. is a side-scrolling platform game where the player controls Mario on a quest to rescue Princess Peach from Bowser. The player runs, jumps across platforms, defeats enemies, and collects power-ups such as the Super Mushroom and the Fire Flower. The game is structured into multiple worlds with increasing difficulty and became one of the most influential platform games in history. 
 ![mario](https://github.com/Alanium007/Alex-Kidd/blob/main/images/SI_3DSVC_SuperMarioBros.jpg)
  
-Wonder Boy (1986) 
+## Wonder Boy (1986) 
 
 Released in 1986 by Sega and developed by Escape (Westone), Wonder Boy is a side-scrolling platform game where the player controls Tom-Tom, a boy trying to rescue his kidnapped girlfriend Tina. The game is notable for its constant movement mechanic: the player must keep moving forward while avoiding enemies and obstacles. A life/energy bar slowly decreases over time, forcing the player to collect fruits and other items to survive. Players can also pick up skateboards, weapons, and other items that affect movement and gameplay. The game was originally released in arcades and later ported to several consoles, including the Sega Master System. 
 ![boy](https://github.com/Alanium007/Alex-Kidd/blob/main/images/wonderboy.jpg)
