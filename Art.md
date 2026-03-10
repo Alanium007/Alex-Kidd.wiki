@@ -38,6 +38,31 @@ We also have explanations about every single element in the game, like the treas
 ![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/13.png)
 ![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/14.png)
 
+Finally, it explains how the game works and other things like the puntuations and hints.
+
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/15.png)
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/16.png)
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/17.png)
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/18.png)
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/19.png)
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/20.png)
+
+On the final pages you have a table to record the scores.
+
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/21.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
