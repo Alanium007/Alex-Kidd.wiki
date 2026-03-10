@@ -52,22 +52,60 @@ The game has 17 stages in total.
 
 ## **`LEVELS`**
 
-| Stage | Name | Description | Characters | Shop items |
-|:---|:---:|:---|:---:|:---:|
-|**1 - 2**|Mountain Eternal|Mt. Eternal is one of the longest levels in the game, being comprised of three distinct areas. Alex Kidd begins on the top of the mountain and must climb down; as such, the first area is a large vertical descent, with no horizontal scrolling. Once the player reaches the bottom the second part from the first area begins automatically as Alex Kidd falls on a body of water. This is the first underwater segment in the game, allowing the player to get accustomed with the swimming controls. Both of these areas have only weaker enemies aside of one single Fishman. The second area is the first motorcycle segment in the game. If the player collected enough Baum in the first area, one can buy a Sukopako Motorcycle inside the shop right at the beginning, allowing it to zip through this area with ease.|ENEMIES: Kaicho, Petit Fish, Fishman, Killer Fish, Kaerun, Sasori ; BOSS: Gooseka the Slippery|Sukopako Motorcycle, Power Bracelet and Teleport Powder|
-|**3**|Lake Fathom|Lake Fathom is set entirely underwater, with trickier enemies and terrain than the underwater area in the previous level. Two Tentacles appear in fixed spots in the level, blocking the player's path. By defeating the first Tentacles the player can reach a hidden path which leads into a open area where the player can collect lots of money.|ENEMIES: Petit Fish, Killer Fish, Tentacles| NO SHOP |
-|**4 - 5**|Island of Saint Nurari|This level is divided into two distinct areas. The first area is a regular sidescrolling level, with lots of blue and red blocks blocking the path which the player has to dig through with punches. Saint Nurari waits at the end of this area, giving Alex Kidd a Peticopter and revealing to Alex that he is a prince from Radaxian. The second area is the first Peticopter level in the game. Various money bags are scattered in this area, along with red bricks and a few enemies. If Alex loses the Peticopter, he will fall in the lake area below.|ENEMIES: Kaicho, Fly Fish, Petit Fish, Killer Fish, Sasori| NO SHOP |
-|**6**|Right at the beginning of the level is a shop where the player can buy a Peticopter. This is entirely optional, as the level can still be played without it, though it is definitely helpful as it allows the player to reach the various money bags and avoid most enemies. After helping the village, the Village Elder informs Alex that his elder brother, Igul, is imprisoned in the Radaxian Castle.|ENEMIES: ; BOSS: |  |
-|**7**|Mt. Kave is a tricky level, featuring lots of blocks blocking the path and small lava pits which kill the player. Halfway through the player can obtain a Telepathy Ball, an indispensable item for the Janken matches, though it involves falling through a narrow passage and reaching the platform after a lava pit. If the skull box near the path is destroyed, the passage will increase, making it easier to enter. Without using the box, the player needs to either gain enough momentum before falling down or use a Psychic Wand to float to the platform. To exit the passage where the item is the player only needs to move forward to reveal the secret exit.|ENEMIES: ; BOSS: |  |
-|**8**|The Blakwoods involves some tough platforming, with floating blocks over large spiked pits which the player must jump on to cross. At the beginning of the level is a shop where the player can buy a Sukopako Motorcycle; the player must be very careful when crossing the level on the motorcycle, as hitting a indestructible block will cause the player to fall on the spikes and lose a life. If the player has difficulty with the platforming, it is recommended to attempt to go as far as possible with the motorcycle, then use the Psychic Wand to proceed, going forward as fast as possible while avoiding the enemies on the way.|ENEMIES: ; BOSS: |  |
-|**9 - 10**|The first area of the level involves crossing the river on the Suisui Boat. This portion works much like motorcycle segments, with the player having to jump around obstacles and fending off enemies. If the player is hit it will fall in the river, having to finish the remainder of the level underwater. The second area is a simple on-foot section. At the beginning is a shop where the player can purchase a Peticopter, making crossing the level easier. The player must be careful, however, as throughout the level are moving clouds which shoot lightning below at regular intervals.|ENEMIES: ; BOSS: |  |
-|**11**|The description is pretty long, you can find the all the details of the level after this table or clickin here.|
-|**12 - 13**|Radaxian City is comprised of two very short areas. The first area has a shop and involves some simple platforming, ending in the boss fight against Chokkinna. The second area is a Peticopter area which scrolls to the left; the whole area must be crossed on the vehicle, as losing it will cause Alex to fall on the deadly area below.|ENEMIES: ; BOSS: |  |
-|**14 - 15**|In the first area of the level Alex Kidd pays a visit to High Stone, who will give Alex the Hirotta Stone and guide him to Lake Deep, but only if the player obtained the Personal Letter to the Kingdom of Nibana on Radaxian Castle; otherwise High Stone will just shoo Alex Kidd away and refuse to help, with a Ghost appearing to make him go away. The second area is a typical Sukopako Motorcycle area without any new surprises.|ENEMIES: ; BOSS: |  |
-|**16**|This level is one of the biggest stages in the game, featuring several hazards and enemies. Despite the number of rooms the level is mostly straightforward but no less difficult. Various rooms in the level have Flames which are either stationery or move along the floor, often in numbers, challenging the player's platforming skills. Interspersed between the rooms with enemies are various trap rooms which task the player with crossing it as fast as possible while opening the path by breaking rocks; these rooms have either poisonous gas or descending walls which block the player as a spiked ceiling descends.|ENEMIES: ; BOSS: |  |
-|**17**|The lake isn't much a level as it is a playable epilogue. By diving down into the very short underwater area the player will reach a room with a door, where Alex Kidd will insert the Sun Stone Medallion and Moonlight Stone Medallion. On the room inside the player must solve the puzzle to reveal the Gold Crown, stepping on the symbols in the ground in the correct order given by the Hirotta Stone. Once the player picks the Gold Crown, the player will beat the game.|ENEMIES: |  |
 
-**STAGE 11**
+### **STAGE 1 - 2 | Mountain Eternal**
+Mt. Eternal is one of the longest levels in the game, being comprised of three distinct areas. Alex Kidd begins on the top of the mountain and must climb down; as such, the first area is a large vertical descent, with no horizontal scrolling. Once the player reaches the bottom the second part from the first area begins automatically as Alex Kidd falls on a body of water. This is the first underwater segment in the game, allowing the player to get accustomed with the swimming controls. Both of these areas have only weaker enemies aside of one single Fishman. 
+
+
+The second area is the first motorcycle segment in the game. If the player collected enough Baum in the first area, one can buy a Sukopako Motorcycle inside the shop right at the beginning, allowing it to zip through this area with ease.
+
+| ENEMIES | BOSS | SHOP |
+|:---:|:---:|:---:|
+|Kaicho, Petit Fish, Fishman, Killer Fish, Kaerun, Sasori|Gooseka the Slippery|Sukopako Motorcycle, Power Bracelet and Teleport Powder|
+
+### **STAGE 3 | Lake Fathom**
+
+Lake Fathom is set entirely underwater, with trickier enemies and terrain than the underwater area in the previous level. Two Tentacles appear in fixed spots in the level, blocking the player's path. By defeating the first Tentacles the player can reach a hidden path which leads into a open area where the player can collect lots of money.
+| ENEMIES |
+|:---:|
+|ENEMIES: Petit Fish, Killer Fish, Tentacles|
+
+### **STAGE 4 - 5 | Island of Saint Nurari** 
+This level is divided into two distinct areas. The first area is a regular sidescrolling level, with lots of blue and red blocks blocking the path which the player has to dig through with punches. Saint Nurari waits at the end of this area, giving Alex Kidd a Peticopter and revealing to Alex that he is a prince from Radaxian. The second area is the first Peticopter level in the game. Various money bags are scattered in this area, along with red bricks and a few enemies. If Alex loses the Peticopter, he will fall in the lake area below.
+
+| ENEMIES |
+|:---:|
+|Kaicho, Fly Fish, Petit Fish, Killer Fish, Sasori|
+
+### **STAGE 6 | Village of Namui**
+Right at the beginning of the level is a shop where the player can buy a Peticopter. This is entirely optional, as the level can still be played without it, though it is definitely helpful as it allows the player to reach the various money bags and avoid most enemies. After helping the village, the Village Elder informs Alex that his elder brother, Igul, is imprisoned in the Radaxian Castle.
+
+| ENEMIES | BOSS | SHOP |
+|:---:|:---:|:---:|
+|Kaicho, Sasori, Daruman|Ox|Peticopter, Magic Capsule A and 1UP|
+
+### **STAGE 7 | Mountain Kave**
+Mt. Kave is a tricky level, featuring lots of blocks blocking the path and small lava pits which kill the player. Halfway through the player can obtain a Telepathy Ball, an indispensable item for the Janken matches, though it involves falling through a narrow passage and reaching the platform after a lava pit. If the skull box near the path is destroyed, the passage will increase, making it easier to enter. Without using the box, the player needs to either gain enough momentum before falling down or use a Psychic Wand to float to the platform. To exit the passage where the item is the player only needs to move forward to reveal the secret exit.
+
+| ENEMIES | BOSS |
+|:---:|:---:|
+|Sasori, Rolling Rock, Derobat, Flame|Chokkinna the Sly|
+
+### **STAGE 8 | The Blakwoods**
+The Blakwoods involves some tough platforming, with floating blocks over large spiked pits which the player must jump on to cross. At the beginning of the level is a shop where the player can buy a Sukopako Motorcycle; the player must be very careful when crossing the level on the motorcycle, as hitting a indestructible block will cause the player to fall on the spikes and lose a life. If the player has difficulty with the platforming, it is recommended to attempt to go as far as possible with the motorcycle, then use the Psychic Wand to proceed, going forward as fast as possible while avoiding the enemies on the way.
+
+| ENEMIES | BOSS | SHOP |
+|:---:|:---:|:---:|
+|Sasori, Derobat, Tekkochan|Grizzly Bear|Sukopako Motorcycle, Magic Capsule A and Psychic Wand|
+
+### **STAGE 9 - 10 | Bingoo Lowland**
+The first area of the level involves crossing the river on the Suisui Boat. This portion works much like motorcycle segments, with the player having to jump around obstacles and fending off enemies. If the player is hit it will fall in the river, having to finish the remainder of the level underwater. The second area is a simple on-foot section. At the beginning is a shop where the player can purchase a Peticopter, making crossing the level easier. The player must be careful, however, as throughout the level are moving clouds which shoot lightning below at regular intervals.
+
+| ENEMIES | BOSS | SHOP |
+|:---:|:---:|:---:|
+|Kaicho, Fly Fish, Petit Fish, Killer Fish, Fishman, Sasori, Flame|Parplin the Pursuer|Peticopter, Magic Capsule B and  Teleport Powder|
+
+### **STAGE 11 | Radaxian Castle**
 The Radaxian Castle is the largest stage so far, and by far the most complex. Only the Janken's Castle (later in the game) is more expansive. Unlike previous levels, which are all horizontal- or vertical-scrolling, this stage scrolls in all four directions and can be traversed in all directions. Alex must travel through almost all rooms in order to complete the level.
 
 Alex enters the first room through the main gate and is immediately greeted by falling spikes. He has two choices here: If quick, Alex can run underneath the spikes before they fall, but the player must make sure to jump over the pink skull box to prevent the appearance of Ghosts. Alternatively, the player can wait until the spikes have fallen, and jump between them. The ladder up leads to the next room.
@@ -88,45 +126,70 @@ The next room contains three spike blocks and a pink skull block. Run under the 
 
 This room contains three moving Flames. With careful timing, Alex can evade the three Flames and reach the ladder at the top. The player simply has to stay close enough to make it up the ladder before it gets Alex. The up-ladder leads to the second battle with Gooseka the Slippery.
 
+| ENEMIES | BOSS |
+|:---:|:---:|
+|Sasori, Kaerun, Derobat, Flame|Gooseka the Slippery|
 
+### **STAGE 12 - 13 | Radaxian City**
+Radaxian City is comprised of two very short areas. The first area has a shop and involves some simple platforming, ending in the boss fight against Chokkinna. The second area is a Peticopter area which scrolls to the left; the whole area must be crossed on the vehicle, as losing it will cause Alex to fall on the deadly area below.
 
+| ENEMIES | BOSS | SHOP |
+|:---:|:---:|:---:|
+|Sasori, Daruman, Kaicho, Flame|Chokkinna the Sly|Magic Capsule A, Magic Capsule B and 1UP|
 
+### **STAGE 14 - 15 | Kindom of Nibana**
+In the first area of the level Alex Kidd pays a visit to High Stone, who will give Alex the Hirotta Stone and guide him to Lake Deep, but only if the player obtained the Personal Letter to the Kingdom of Nibana on Radaxian Castle; otherwise High Stone will just shoo Alex Kidd away and refuse to help, with a Ghost appearing to make him go away. The second area is a typical Sukopako Motorcycle area without any new surprises.|ENEMIES: ; BOSS: |  |
 
+| ENEMIES | BOSS | SHOP |
+|:---:|:---:|:---:|
+|Sasori, Kaerun|Parplin the Pursuer|Sukopako Motorcycle, Power Bracelet and Psychic Wand|
 
+### **STAGE 16 | Janken's Castle**
+This level is one of the biggest stages in the game, featuring several hazards and enemies. Despite the number of rooms the level is mostly straightforward but no less difficult. Various rooms in the level have Flames which are either stationery or move along the floor, often in numbers, challenging the player's platforming skills. Interspersed between the rooms with enemies are various trap rooms which task the player with crossing it as fast as possible while opening the path by breaking rocks; these rooms have either poisonous gas or descending walls which block the player as a spiked ceiling descends.
 
+| ENEMIES | BOSS |
+|:---:|:---:|
+|Derobat, Sasori, Kaerun, Rolling Rock, Flame|Janken the Great|
 
+### **STAGE 17 | Lake Deep**
+The lake isn't much a level as it is a playable epilogue. By diving down into the very short underwater area the player will reach a room with a door, where Alex Kidd will insert the Sun Stone Medallion and Moonlight Stone Medallion. On the room inside the player must solve the puzzle to reveal the Gold Crown, stepping on the symbols in the ground in the correct order given by the Hirotta Stone. Once the player picks the Gold Crown, the player will beat the game.
 
+| ENEMIES |
+|:---:|
+|Enemies, Petit Fish, Fishman|
 
 ## **`CHARACTERS`**
 
 ### ENEMIES
-| Sprite | Name | Description |
-|:---|:---:|:---|
-|![md_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monster%20bird.png) ![mb_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monster%20bird2.png)| [Kaicho / Monster Bird] |  All they do is fly forward, turning back when hitting a wall. |
-|![mf_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monster%20frog1.png) ![mf_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monster%20frog2.png)| [Kaerun / Monster Frog] | They remain on the same position and only jump upwards when the player approaches them. |
-|![s_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/scorpion1.png) ![s_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/scorpion2.png)| [Sasori / Scorpion] | All they do is march forward endlessly, turning back when hitting a wall or edge of a platform. |
-|![pf_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/small%20fish1.png) ![pf_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/small%20fish2.png)| [Petit Fish / Poisonous Fish] | All they do is swim forward endlessly, turning back when hitting a wall. |
-|![kf_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/killer%20fish1.png) ![kf_2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/killer%20fish2.png)| [Killer Fish] | They swim fast forward in a wave-like pattern, turning back when hitting a wall. Because of their more erratic pattern they're harder to deal with. |
-|![m_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/merman1.png) ![m_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/merman2.png)| [Fishman / Merman] | They swim slowly vertically, spitting deadly bubbles upwards whenever the player is above them or somewhat in close range. |
-|![rr_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/rolling%20rock1.png) ![rr_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/rolling%20rock2.png)| [Rolling Rock] | They continuously move forward endlessly, falling from platforms and turning back when hitting a wall. |
-|![b_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/bat1.png) ![b_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/bat2.png)| [Derobat / Bat] | They move fast forward in a wave-like pattern, turning back when hitting a wall. They're especially dangerous on enclosed spaces due to their small hitboxes making them hard to hit consistently. |
-|![mo_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monkey1.png) ![mo_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monkey2.png)| [Tekkochan / Monkey] | They appear high up on the trees in the background, safely out of the player's reach from where they continuously toss green fruits in the player's direction. The only way to reach them is by using a high platform or with the Sukopako Motorcycle. |
-|![h_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/hopper1.png) ![h_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/hopper2.png)| [Daruman / Hopper] | They constantly move forward by hopping a short distance, turning back when hitting a wall. |
-|![sh_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/sea%20horse1.png) ![sh_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/sea%20horse2.png)| [Tatuzo / Sea Horse] | They swim around, moving forward and back while floating about. |
-|![octopus](https://github.com/Alanium007/Alex-Kidd/blob/main/images/octopus.png)| [Tentacles / Octopus] | They're stationery enemies, blocking the path with one large segmented tentacle which they flail about. In order to defeat them the player must destroy each segment of their large tentacle first. |
-|![ff_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/flying%20fish1.png) ![ff_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/flying%20fish2.png)| [Fly Fish] | Appearing in the Pedicopter and Suisui Boat segments, they jump out of the water in an attempt to hit the player. |
-|![f_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/flame1.png) ![f_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/flame2.png)| [Flame]  | They are completely indestructible, standing still or moving in a circular pattern, thus serving more as obstacles. They can only be destroyed if the player punches or kicks an obstacle at them. |
-|![g_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/ghost1.png) ![g_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/ghost2.png)| [Ghost] | They usually pop out of certain interrogation boxes when these are destroyed or pink skull boxes when stepped on, and begin chasing Alex Kidd. They are indestructible, so all the player can do is run away from them when they appear. |
+| Sprite | Name | Points | Description |
+|:---|:---:|:---:|:---|
+|![md_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monster%20bird.png) ![mb_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monster%20bird2.png)| [Kaicho / Monster Bird] | 200 | All they do is fly forward, turning back when hitting a wall. |
+|![mf_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monster%20frog1.png) ![mf_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monster%20frog2.png)| [Kaerun / Monster Frog] | 200 | They remain on the same position and only jump upwards when the player approaches them. |
+|![s_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/scorpion1.png) ![s_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/scorpion2.png)| [Sasori / Scorpion] | 200 | All they do is march forward endlessly, turning back when hitting a wall or edge of a platform. |
+|![pf_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/small%20fish1.png) ![pf_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/small%20fish2.png)| [Petit Fish / Poisonous Fish] | 200 | All they do is swim forward endlessly, turning back when hitting a wall. |
+|![rr_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/rolling%20rock1.png) ![rr_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/rolling%20rock2.png)| [Rolling Rock] | 200 | They continuously move forward endlessly, falling from platforms and turning back when hitting a wall. |
+|![ff_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/flying%20fish1.png) ![ff_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/flying%20fish2.png)| [Flying Fish] | 200 | Appearing in the Pedicopter and Suisui Boat segments, they jump out of the water in an attempt to hit the player. |
+|![b_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/bat1.png) ![b_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/bat2.png)| [Derobat / Bat] | 200 | They move fast forward in a wave-like pattern, turning back when hitting a wall. They're especially dangerous on enclosed spaces due to their small hitboxes making them hard to hit consistently. |
+|![kf_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/killer%20fish1.png) ![kf_2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/killer%20fish2.png)| [Killer Fish] | 400 | They swim fast forward in a wave-like pattern, turning back when hitting a wall. Because of their more erratic pattern they're harder to deal with. |
+|![mo_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monkey1.png) ![mo_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monkey2.png)| [Tekkochan / Monkey] | 400 | They appear high up on the trees in the background, safely out of the player's reach from where they continuously toss green fruits in the player's direction. The only way to reach them is by using a high platform or with the Sukopako Motorcycle. |
+|![h_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/hopper1.png) ![h_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/hopper2.png)| [Daruman / Hopper] | 400 | They constantly move forward by hopping a short distance, turning back when hitting a wall. |
+|![sh_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/sea%20horse1.png) ![sh_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/sea%20horse2.png)| [Tatuzo / Sea Horse] | 400 | They swim around, moving forward and back while floating about. |
+|![m_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/merman1.png) ![m_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/merman2.png)| [Fishman / Merman] | 600 | They swim slowly vertically, spitting deadly bubbles upwards whenever the player is above them or somewhat in close range. |
+|![octopus](https://github.com/Alanium007/Alex-Kidd/blob/main/images/octopus.png)| [Tentacles / Octopus] | 4200 | They're stationery enemies, blocking the path with one large segmented tentacle which they flail about. In order to defeat them the player must destroy each segment of their large tentacle first. |
+|![f_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/flame1.png) ![f_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/flame2.png)| [Flame]  | Immortal* | They are completely indestructible, standing still or moving in a circular pattern, thus serving more as obstacles. *They can only be destroyed if the player punches or kicks an obstacle at them. |
+|![g_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/ghost1.png) ![g_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/ghost2.png)| [Ghost] | Immortal | They usually pop out of certain interrogation boxes when these are destroyed or pink skull boxes when stepped on, and begin chasing Alex Kidd. They are indestructible, so all the player can do is run away from them when they appear. |
 
 ### BOSSES
-| Sprite | Name | Description |
-|:---|:---:|:---|
-|![sh_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/stone_head1.png) ![sh_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/stone_head2.png)| [Gooseka the Slippery / "Stone-Head"] | Third henchman of Janken the Great. He is a secondary antagonist who must be defeated in Janken matches in order to progress. Gooseka appears in two locations: just prior to Alex reaching Lake Fathom, and at the Radaxian Castle.|
-|![gox_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/ox1.png) ![gox_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/ox2.png)| [Ox] | Large red bull which is fought at the end of the Village of Namui. All it does is constantly charge forward, changing its direction when reaching the corners of the screen. Every time it gets hit it is pushed back before resuming his charging, becoming faster every time.|
-|![ssh_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/scissors_head1.png) ![ssh_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/scissors_head2.png)| [Chokkinna the Sly] | Second henchman of Janken the Great. He is a secondary antagonist who must be defeated at Janken in order to progress. Chokkinna appears in two locations in the game: at the end of Mt. Kave, and in the City of Radaxian.|
-|![gb_s](https://github.com/Alanium007/Alex-Kidd/blob/main/images/grizzly%20bear.png)| [Grizzly Bear] | Large humanoid bear carrying a sword. All it does is move forward, attempting to hit the player with the sword. The fight is made more complicated due to the presence of a Tekkochan in one of the trees in the background.|
-|![ph_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/paper_head1.png) ![ph_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/paper_head2.png)| [Parplin the Pursuer / "Paper-Head"] | First henchman of Janken the Great. He is a secondary antagonist who must be defeated at Janken in order to progress. Parplin appears in two locations in the game: at the end of Bingoo Lowland, and in the Kingdom of Nibana.|
-|![jan_s](https://github.com/Alanium007/Alex-Kidd/blob/main/images/janken_s.png)| [Janken the Great / Janken / King / Emperor] | An alien invader of Radaxian and alleged kidnapper of King Thunder. During his boss fight Janken simply stands still on the same spot he is when the player enters his room, constantly shooting energy balls which travel forward in a wave pattern. The player can easily exploit a blind spot right in front of him, thus avoiding his shots while being able to safely hit him.|
+| Sprite | Name | Points | Description |
+|:---|:---:|:---:|:---|
+|![gox_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/ox1.png) ![gox_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/ox2.png)| [Ox] | 600 | Large red bull which is fought at the end of the Village of Namui. All it does is constantly charge forward, changing its direction when reaching the corners of the screen. Every time it gets hit it is pushed back before resuming his charging, becoming faster every time.|
+|![gb_s](https://github.com/Alanium007/Alex-Kidd/blob/main/images/grizzly%20bear.png)| [Grizzly Bear] | 800 | Large humanoid bear carrying a sword. All it does is move forward, attempting to hit the player with the sword. The fight is made more complicated due to the presence of a Tekkochan in one of the trees in the background.|
+|![ph_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/paper_head1.png) ![ph_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/paper_head2.png)| [Parplin the Pursuer / "Paper-Head"] | 2000* | First henchman of Janken the Great. He is a secondary antagonist who must be defeated at Janken in order to progress. Parplin appears in two locations in the game: at the end of Bingoo Lowland, and in the Kingdom of Nibana.|
+|![ssh_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/scissors_head1.png) ![ssh_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/scissors_head2.png)| [Chokkinna the Sly] | 2000* | Second henchman of Janken the Great. He is a secondary antagonist who must be defeated at Janken in order to progress. Chokkinna appears in two locations in the game: at the end of Mt. Kave, and in the City of Radaxian.|
+|![sh_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/stone_head1.png) ![sh_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/stone_head2.png)| [Gooseka the Slippery / "Stone-Head"] | 2000* | Third henchman of Janken the Great. He is a secondary antagonist who must be defeated in Janken matches in order to progress. Gooseka appears in two locations: just prior to Alex reaching Lake Fathom, and at the Radaxian Castle.|
+|![jan_s](https://github.com/Alanium007/Alex-Kidd/blob/main/images/janken_s.png)| [Janken the Great / Janken / King / Emperor] | 10000 | An alien invader of Radaxian and alleged kidnapper of King Thunder. During his boss fight Janken simply stands still on the same spot he is when the player enters his room, constantly shooting energy balls which travel forward in a wave pattern. The player can easily exploit a blind spot right in front of him, thus avoiding his shots while being able to safely hit him.|
+
+*For hitting directly over the head | +200 points
 
 # GAMEPLAY
 
