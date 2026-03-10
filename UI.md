@@ -20,6 +20,10 @@ Shops: At specific locations in the game, the player can enter shops where they 
 
 ![alt](https://github.com/Alanium007/Alex-Kidd/blob/main/pantalla%20tenda)
 
+The player can acces to an inventory to use some objects that give to the player some special powers
+
+![alt](url)
+
 Janken (Rock–Paper–Scissors): To defeat some bosses, the player must play a rock–paper–scissors game. Winning the round allows the player to continue the fight, while losing may result in losing a life.
 
 ![alt](https://github.com/Alanium007/Alex-Kidd/blob/main/batalla%20boss.png)
@@ -54,6 +58,16 @@ After completing the final stages and defeating the last boss, Alex successfully
 ![alt](https://github.com/Alanium007/Alex-Kidd/blob/main/the%20end.png)
 
 ***
+## Heads Up Display Analysis
 
+The player can open an inventory that shows some importants things:
+
+![alt](https://github.com/Alanium007/Alex-Kidd/blob/main/inventori%20mapa)
+
+Lives: Indicates how many lives the player has left before reaching the Game Over screen.
+
+Money (Baums): The currency collected during the levels, used to purchase items in shops.
+
+Items / Equipment: Certain items obtained during gameplay affect the player’s abilities, such as vehicles or power-ups.
 
 
