@@ -51,13 +51,16 @@ On the final pages you have a table to record the scores.
 
 ![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/21.png)
 
+
 # Sprites
 We used the website [Spriters Resource](https://www.spriters-resource.com/master_system/alexkiddmw/) to get the sprites
+
 
 ## Characters
 
 ### Alex Kidd
 [Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/10911.png) to see Alex Kidd assets
+
 
 ## Enemies
 
@@ -66,6 +69,34 @@ We used the website [Spriters Resource](https://www.spriters-resource.com/master
 
 ### Enemies
 [Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/35938.png) to see enemies assets
+
+
+##Backgrounds
+
+### King High Stone's Throne Room
+[Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/103353.png) to see enemies assets
+
+### Lake Cragg
+[Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/51712.png) to see enemies assets
+
+
+## Miscellaneous
+
+### Ending
+[Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/51713.png) to see Ending assets
+
+### Font
+[Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/51711.png) to see Font assets
+
+### Pause, Shop & Items
+[Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/51710.png) to see Pause, Shop and Items assets
+
+### Tileset, NPCs and Powerups
+[Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/163402.png) to see Tilset, NPCs and Powerups assets
+
+### Title Screen
+[Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/83243.png) to see Title Screen assets
+
 
 
 
