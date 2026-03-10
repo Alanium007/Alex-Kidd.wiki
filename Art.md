@@ -65,19 +65,19 @@ We used the website [Spriters Resource](https://www.spriters-resource.com/master
 ## Enemies
 
 ### Bosses
-[Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/51709.png) to see bosses assets
+[Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/51709.png) to see Bosses assets
 
 ### Enemies
-[Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/35938.png) to see enemies assets
+[Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/35938.png) to see Enemies assets
 
 
 ##Backgrounds
 
 ### King High Stone's Throne Room
-[Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/103353.png) to see enemies assets
+[Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/103353.png) to see King High Stone's Throne Room assets
 
 ### Lake Cragg
-[Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/51712.png) to see enemies assets
+[Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/51712.png) to see Lake Gragg assets
 
 
 ## Miscellaneous
