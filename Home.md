@@ -13,7 +13,7 @@ The game consists of 17 stages. At the end of some stages, Alex has to face a Bo
 ## Team memebers
 Alan del Tío
  * 
- * [Alanium](https://github.com/Alanium007)
+ * [Alanium007](https://github.com/Alanium007)
 
 Ian León
  *
