@@ -51,6 +51,9 @@ On the final pages you have a table to record the scores.
 
 ![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/21.png)
 
+# Sprites
+We used the website [Click here to see the web](https://www.spriters-resource.com/master_system/alexkiddmw/) to get the sprites
+
 
 
 
