@@ -55,18 +55,5 @@ After completing the final stages and defeating the last boss, Alex successfully
 
 ***
 
-## Heads Up Display Analysis
 
-The in-game interface shows several important elements that help the player track their progress:
 
-Lives: Indicates how many lives the player has left before reaching the Game Over screen.
-
-Money (Baums): The currency collected during the levels, used to purchase items in shops.
-
-Items / Equipment: Certain items obtained during gameplay affect the player’s abilities, such as vehicles or power-ups.
-
-UI Navigation Map
-
-The basic flow of the game screens can be summarized as follows:
-
-Title Screen → Start Game → Gameplay Levels → Boss Encounters / Shops / Vehicles → Level Completed → Next Level → Game Completed or Game Over → Return to Title Screen
