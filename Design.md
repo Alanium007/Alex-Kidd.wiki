@@ -27,7 +27,7 @@
 * ### [Control](https://github.com/Alanium007/Alex-Kidd/wiki/Design#controls)
 
 # Narrative structure
-The game is set in the fictional kingdom of Radaxian, a world ruled by tyranny. The protagonist, Alex Kidd, is a young martial arts expert who lives on Mount Eternal, training in solitude.
+The game is set in the fictional kingdom of Radaxian, a world ruled by tyranny. The protagonist, Alex Kidd, is a young martial arts expert who lives on Mountain Eternal, training in solitude.
 
 The story begins when Alex discovers that the peaceful kingdom of Radaxian is under the control of the evil Janken the Great, who has usurped the throne and turned the citizens to stone.
 During his journey, Alex discovers that he is actually the lost prince of Radaxian. His mission evolves from a simple adventure into a quest for identity and the restoration of righteous order.
