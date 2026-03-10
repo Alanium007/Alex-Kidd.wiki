@@ -71,7 +71,7 @@ We used the website [Spriters Resource](https://www.spriters-resource.com/master
 [Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/35938.png) to see Enemies assets
 
 
-##Backgrounds
+## Backgrounds
 
 ### King High Stone's Throne Room
 [Click Here](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/103353.png) to see King High Stone's Throne Room assets
