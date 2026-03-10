@@ -52,8 +52,7 @@ In the game, you can find five key objects to advance in the story.
 |![sun](https://github.com/Alanium007/Alex-Kidd/blob/main/images/medallon_luna.png) ![moon](https://github.com/Alanium007/Alex-Kidd/blob/main/images/medallon_sol.png)|Sun & Moonlight Stone Medallions|Medallions that must be used in order to open the door in Lake Deep, where the Gold Crown is located.|
 |![crown](https://github.com/Alanium007/Alex-Kidd/blob/main/images/corona.png)|Gold Crown|Crown of the ruler of Radaixan|
 |![stone](https://github.com/Alanium007/Alex-Kidd/blob/main/images/piedra.png)|Hirotta Stone|It is obtained by giving the personal letter; it contains the information to obtain the Gold Crown.|
-|![letter](https://github.com/Alanium007/Alex-Kidd/blob/main/images/carta.png)
-|Personal letter to the kingdom of Nibana|It is obtained after rescuing Egle|
+|![letter](https://github.com/Alanium007/Alex-Kidd/blob/main/images/carta.png)|Personal letter to the kingdom of Nibana|It is obtained after rescuing Egle|
 
 # Analysis of each level
 
