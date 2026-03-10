@@ -22,3 +22,20 @@ In the first pages of the manual we have instructions on how the game works, an 
 ![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/5.png)
 ![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/6.png)
 ![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/7.png)
+
+We also have explanations about every single element in the game, like the treasures, the powers, the boxes, the shop...
+
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/8.png)
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/9.png)
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/10.png)
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/11.png)
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/12.png)
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/13.png)
+![](https://github.com/Alanium007/Alex-Kidd/blob/main/Imatges/14.png)
+
+
+
+
+
+
+
