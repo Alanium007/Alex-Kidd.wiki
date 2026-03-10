@@ -1,10 +1,10 @@
 # Page Content
 * ### [Narrative structure](https://github.com/Alanium007/Alex-Kidd/wiki/Design#narrative-structure-1)
-  ####[Story-related characters](https://github.com/Alanium007/Alex-Kidd/wiki/Design#story-related-characters)
+  #### [Story-related characters](https://github.com/Alanium007/Alex-Kidd/wiki/Design#story-related-characters)
 * ### [Analysis of each level](https://github.com/Alanium007/Alex-Kidd/wiki/Design#analysis-of-each-level-1)
 
   #### [Levels](https://github.com/Alanium007/Alex-Kidd/wiki/Design#analysis-of-each-level-1)
-     * [Stage 1 - 2]()
+     * [Stage 1 - 2](https://github.com/Alanium007/Alex-Kidd/wiki/Design#stage-1---2--mountain-eternal)
      * [Stage 3](https://github.com/Alanium007/Alex-Kidd/wiki/Design#stage-3--lake-fathom)
      * [Stage 4 - 5](https://github.com/Alanium007/Alex-Kidd/wiki/Design#stage-4---5--island-of-saint-nurari)
      * [Stage 6](https://github.com/Alanium007/Alex-Kidd/wiki/Design#stage-6--village-of-namui)
@@ -33,23 +33,26 @@ The story begins when Alex discovers that the peaceful kingdom of Radaxian is un
 During his journey, Alex discovers that he is actually the lost prince of Radaxian. His mission evolves from a simple adventure into a quest for identity and the restoration of righteous order.
 
 ## **`Story-related characters`**
-|Name|Description|
-|:---:|:---|
-|Alex||
-|King Thunder||
-|Saint Nurari||
-|Queen Patricia||
-|Prince Eagle||
-|High Stone||
-|Princess Lora||
-|Janken the Great||
+|Spirte|Name|Description|
+|:---:|:---:|:---|
+||Alex|An orphan who lives alone on Mountain Eternal, on the planet Aries, where he has trained by Saint Nurari the Shellcore technique.|
+||King Thunder|King of Radaxian, when Janken the Great invaded Radaxian, it was believed he was kidnapped by Janken. Later, it is discovered that he was alive on the planet Paperock. Alex goes to rescue him, but he confesses that he was there of his own free will.|
+||Saint Nurari|A hermit who lives on an island in Lake Fathom, Alex's foster father and mentor, he taught him the way of Shellcore techniques.|
+||Queen Patricia|Queen of Radaxian. When Janken the Great invades Radaxian, it is initially thought that Patricia had been kidnapped by him, although it is later revealed that she was being kept safe from the start.|
+||Prince Egle|Alex Kidd's twin brother and temporary ruler of Radaxian, until King Thunder's return.|
+||High Stone|He is the King of the Kingdom of Nibana who lives in his castle even after the invasion of Janken the Great.|
+||Princess Lora|Princess of Radaxian and wife of Prince Egle. In the events of the game, she is imprisoned in Janken the Great's castle by him after he invades the planet Aries.|
+||Janken the Great|Emperor of the planet Janbarik. He invaded the planet Aries along with his subjects: Gooseka, Chokkina, and Parplin. Suspected kidnapper of King Thunder.|
 
-The narrative is straightforward and typical of 1980s arcade games:
-Clear motivation: defeat the tyrant.
-Linear progression through different territories.
-Encounters with generals before the final boss.
-Revelation of the hero's lineage.
-Final battle to liberate the kingdom.
+## **`Key items`**
+In the game, you can find five key objects to advance in the story.
+
+|Sprite|Name|Description|
+|:---:|:---:|:---|
+||Sun & Moonlight Stone Medallions|Medallions that must be used in order to open the door in Lake Deep, where the Gold Crown is located.|
+||Gold Crown|Crown of the ruler of Radaixan|
+||Hirotta Stone|It is obtained by giving the personal letter; it contains the information to obtain the Gold Crown.|
+||Personal letter to the kingdom of Nibana|It is obtained after rescuing Egle|
 
 # Analysis of each level
 
@@ -196,7 +199,7 @@ The lake isn't much a level as it is a playable epilogue. By diving down into th
 *For hitting directly over the head | +200 points
 
 ## **`Shop items / Power Ups `**
-|Sprite|Name|Price|Description|
+|Sprite|Name|Price (Baums*)|Description|
 |:---:|:---:|:---:|:---|
 ||Teleport Powder|100U|This magic powder makes you invisible to the enemy. So you can maneuver right through them. But remember: Its magic only lasts a short time.|
 ||The Power Bracelet|100U|Use this bracelet to create "The Shocking Waves of Destruction," a powerful ancient trick in the art of Shellcore. NOTE: The bracelet will disappear when you lose a life or when you enter a new location. Also, the bracelet can't be used in the water.|
@@ -207,21 +210,34 @@ The lake isn't much a level as it is a playable epilogue. By diving down into th
 ||Sukopako Motorcycle|200U|Not only is it fast. It can also break rocks. But it can't go in water. And it can't go in reverse.|
 ||Peticopter|200U|It's like a helicopter that's equippped with a missile.|
 
+*Baums = the actual currency of the planets Aries and Janbarik (Paperock).
+
 # Gameplay
 Alex Kidd in Miracle World is a side-scrolling 2D platform game in which the player controls Alex as he travels through a series of connected stages, each filled with enemies, obstacles, and environmental hazards. The basic objective in every stage is to reach the end while avoiding contact with enemies and dangerous elements, since Alex dies instantly from a single hit. Movement is based on walking and jumping, and the player must carefully time jumps to cross gaps, avoid traps, and land safely on platforms. 
 
 A key part of the gameplay is the interaction with the environment, as Alex can break certain blocks using his punch. These blocks may hide money, items, or secret passages, encouraging exploration and experimentation rather than simply moving forward. The money collected throughout the stages can be used in shops or hidden areas to purchase items and vehicles that temporarily change how the game plays. These include vehicles such as a motorbike or a small helicopter, which allow Alex to move faster, cross dangerous areas more easily, or reach places that would otherwise be inaccessible. 
 
-Boss encounters are another defining gameplay feature and differ greatly from traditional action-based fights. Instead of using reflexes or attack patterns, many bosses are defeated through a game of rock–paper–scissors, known as jan-ken-pon. The player must correctly predict the boss’s choices and win multiple rounds to progress, while losing results in immediate death. 
+Boss encounters are another defining gameplay feature and differ greatly from traditional action-based fights. Instead of using reflexes or attack patterns, many bosses are defeated through a game of rock–paper–scissors, known as jan-ken-pon. The player must correctly predict the boss’s choices and win multiple rounds to progress, while losing results in immediate death.
+
+## **`Boxes `**
+Throughout the game, you can find different boxes which have different symbols and, therefore, different uses.
+
+|Sprite|Description|
+|:---:|:---|
+||It contains money bags; the small one contains 10U and the large one contains 20U.|
+||They can touch three different objects: the power bracelet, 1UP, or a ghost.|
+||It will make a ghost appear.|
+||It contains an important object or an alternative path.|
+||It causes the ghosts to stop following Alex.|
 
 # Controls
 Alex Kidd in Miracle World uses a very simple control scheme typical of mid-1980s console games, which has a directional pad and two action buttons. The directional pad is used to move Alex left and right across the screen and to control his movement while jumping, allowing the player to adjust positioning in midair. The other action button is used to punch, which is Alex’s main method of attacking enemies and interacting with the environment. In addition to movement and combat, the directional pad is used for contextual interactions, such as entering doors, activating vehicles, or selecting options during boss encounters. 
 
 Also, the controls may change if the player has a vehicle engaged.
-|Sukopako Motorcycle|Peticopter|
-|:---|:---|
-|To accelerate -- RIGHT ARROW.|To pilot the helicopter -- ARROWS.|
-|To slow down -- LEFT ARROW.|To accelerate -- BUTTON 1.|
-|To jump -- BUTTON 1.|To fire a missile -- BUTTON 2.|
+|Sukopako Motorcycle|Peticopter|The Suisui Boat|
+|:---|:---|:---|
+|To accelerate -- RIGHT ARROW.|To pilot the helicopter -- ARROWS.|To accelerate the speedboat -- use the RIGHT ARROW.|
+|To slow down -- LEFT ARROW.|To accelerate -- BUTTON 1.|To slow down the speedboat -- use the LEFT ARROW.|
+|To jump -- BUTTON 1.|To fire a missile -- BUTTON 2.|To fire the speedboat -- press BUTTON 2.|
 
 ![controls](https://github.com/Alanium007/Alex-Kidd/blob/main/images/Controls.png)
