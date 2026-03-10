@@ -2,24 +2,24 @@
 * ### [Narrative structure]()
 * ### [Analysis of each level]()
 
-  #### LEVELS
-     * Stage 1 - 2
-     * Stage 3
-     * Stage 4 - 5
-     * Stage 6
-     * Stage 7 - 2
-     * Stage 8 - 2
-     * Stage 9 - 10
-     * Stage 11
-     * Stage 12 - 13
-     * Stage 14 - 15
-     * Stage 16
-     * Stage 17
+  #### [LEVELS]()
+     * [Stage 1 - 2]()
+     * [Stage 3]()
+     * [Stage 4 - 5]()
+     * [Stage 6]()
+     * [Stage 7]()
+     * [Stage 8]()
+     * [Stage 9 - 10]()
+     * [Stage 11]()
+     * [Stage 12 - 13]()
+     * [Stage 14 - 15]()
+     * [Stage 16]()
+     * [Stage 17]()
 
-> ### CHARACTERS
->> ENEMIES
->>>
->> BOSSES
+
+  #### [CHARACTERS]()
+     * [Enemies]()
+     * [Bosses]()
 
 * ### [Gameplay]()
 * ### [Control]()
@@ -31,13 +31,16 @@ The story begins when Alex discovers that the peaceful kingdom of Radaxian is un
 During his journey, Alex discovers that he is actually the lost prince of Radaxian. His mission evolves from a simple adventure into a quest for identity and the restoration of righteous order.
 
 ## **`Story-related characters`**
-Alex 
-King Thunder
-Saint Nurari
-Queen Patricia
-Prince Eagle
-High Stone
-Princess Lora
+|Name|Description|
+|:---:|:---|
+|Alex||
+|King Thunder||
+|Saint Nurari||
+|Queen Patricia||
+|Prince Eagle||
+|High Stone||
+|Princess Lora||
+|Janken the Great||
 
 The narrative is straightforward and typical of 1980s arcade games:
 Clear motivation: defeat the tyrant.
@@ -52,10 +55,8 @@ The game has 17 stages in total.
 
 ## **`LEVELS`**
 
-
 ### **STAGE 1 - 2 | Mountain Eternal**
 Mt. Eternal is one of the longest levels in the game, being comprised of three distinct areas. Alex Kidd begins on the top of the mountain and must climb down; as such, the first area is a large vertical descent, with no horizontal scrolling. Once the player reaches the bottom the second part from the first area begins automatically as Alex Kidd falls on a body of water. This is the first underwater segment in the game, allowing the player to get accustomed with the swimming controls. Both of these areas have only weaker enemies aside of one single Fishman. 
-
 
 The second area is the first motorcycle segment in the game. If the player collected enough Baum in the first area, one can buy a Sukopako Motorcycle inside the shop right at the beginning, allowing it to zip through this area with ease.
 
@@ -66,9 +67,10 @@ The second area is the first motorcycle segment in the game. If the player colle
 ### **STAGE 3 | Lake Fathom**
 
 Lake Fathom is set entirely underwater, with trickier enemies and terrain than the underwater area in the previous level. Two Tentacles appear in fixed spots in the level, blocking the player's path. By defeating the first Tentacles the player can reach a hidden path which leads into a open area where the player can collect lots of money.
+
 | ENEMIES |
 |:---:|
-|ENEMIES: Petit Fish, Killer Fish, Tentacles|
+|Petit Fish, Killer Fish, Tentacles|
 
 ### **STAGE 4 - 5 | Island of Saint Nurari** 
 This level is divided into two distinct areas. The first area is a regular sidescrolling level, with lots of blue and red blocks blocking the path which the player has to dig through with punches. Saint Nurari waits at the end of this area, giving Alex Kidd a Peticopter and revealing to Alex that he is a prince from Radaxian. The second area is the first Peticopter level in the game. Various money bags are scattered in this area, along with red bricks and a few enemies. If Alex loses the Peticopter, he will fall in the lake area below.
@@ -138,7 +140,7 @@ Radaxian City is comprised of two very short areas. The first area has a shop an
 |Sasori, Daruman, Kaicho, Flame|Chokkinna the Sly|Magic Capsule A, Magic Capsule B and 1UP|
 
 ### **STAGE 14 - 15 | Kindom of Nibana**
-In the first area of the level Alex Kidd pays a visit to High Stone, who will give Alex the Hirotta Stone and guide him to Lake Deep, but only if the player obtained the Personal Letter to the Kingdom of Nibana on Radaxian Castle; otherwise High Stone will just shoo Alex Kidd away and refuse to help, with a Ghost appearing to make him go away. The second area is a typical Sukopako Motorcycle area without any new surprises.|ENEMIES: ; BOSS: |  |
+In the first area of the level Alex Kidd pays a visit to High Stone, who will give Alex the Hirotta Stone and guide him to Lake Deep, but only if the player obtained the Personal Letter to the Kingdom of Nibana on Radaxian Castle; otherwise High Stone will just shoo Alex Kidd away and refuse to help, with a Ghost appearing to make him go away. The second area is a typical Sukopako Motorcycle area without any new surprises.
 
 | ENEMIES | BOSS | SHOP |
 |:---:|:---:|:---:|
@@ -163,7 +165,7 @@ The lake isn't much a level as it is a playable epilogue. By diving down into th
 ### ENEMIES
 | Sprite | Name | Points | Description |
 |:---|:---:|:---:|:---|
-|![md_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monster%20bird.png) ![mb_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monster%20bird2.png)| [Kaicho / Monster Bird] | 200 | All they do is fly forward, turning back when hitting a wall. |
+|![md_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monster%20bird.png) ![mb_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monster%20bird2.png)| Kaicho / Monster Bird | 200 | All they do is fly forward, turning back when hitting a wall. |
 |![mf_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monster%20frog1.png) ![mf_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/monster%20frog2.png)| [Kaerun / Monster Frog] | 200 | They remain on the same position and only jump upwards when the player approaches them. |
 |![s_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/scorpion1.png) ![s_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/scorpion2.png)| [Sasori / Scorpion] | 200 | All they do is march forward endlessly, turning back when hitting a wall or edge of a platform. |
 |![pf_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/small%20fish1.png) ![pf_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/small%20fish2.png)| [Petit Fish / Poisonous Fish] | 200 | All they do is swim forward endlessly, turning back when hitting a wall. |
@@ -181,7 +183,7 @@ The lake isn't much a level as it is a playable epilogue. By diving down into th
 
 ### BOSSES
 | Sprite | Name | Points | Description |
-|:---|:---:|:---:|:---|
+|:---:|:---:|:---:|:---|
 |![gox_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/ox1.png) ![gox_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/ox2.png)| [Ox] | 600 | Large red bull which is fought at the end of the Village of Namui. All it does is constantly charge forward, changing its direction when reaching the corners of the screen. Every time it gets hit it is pushed back before resuming his charging, becoming faster every time.|
 |![gb_s](https://github.com/Alanium007/Alex-Kidd/blob/main/images/grizzly%20bear.png)| [Grizzly Bear] | 800 | Large humanoid bear carrying a sword. All it does is move forward, attempting to hit the player with the sword. The fight is made more complicated due to the presence of a Tekkochan in one of the trees in the background.|
 |![ph_s1](https://github.com/Alanium007/Alex-Kidd/blob/main/images/paper_head1.png) ![ph_s2](https://github.com/Alanium007/Alex-Kidd/blob/main/images/paper_head2.png)| [Parplin the Pursuer / "Paper-Head"] | 2000* | First henchman of Janken the Great. He is a secondary antagonist who must be defeated at Janken in order to progress. Parplin appears in two locations in the game: at the end of Bingoo Lowland, and in the Kingdom of Nibana.|
@@ -191,8 +193,19 @@ The lake isn't much a level as it is a playable epilogue. By diving down into th
 
 *For hitting directly over the head | +200 points
 
-# GAMEPLAY
+## **`SHOP ITEMS / POWER UPS`**
+|Sprite|Name|Price|Description|
+|:---:|:---:|:---:|:---|
+||Teleport Powder|100U|This magic powder makes you invisible to the enemy. So you can maneuver right through them. But remember: Its magic only lasts a short time.|
+||The Power Bracelet|100U|Use this bracelet to create "The Shocking Waves of Destruction," a powerful ancient trick in the art of Shellcore. NOTE: The bracelet will disappear when you lose a life or when you enter a new location. Also, the bracelet can't be used in the water.|
+||Alex Kidd / 1UP|500U|You can actually buy yourself another life.|
+||The Cane of Flight|120U|This cane give you so much psychic power that you can actually fly for a limited amount of time.|
+||The Magic Capsule A|100U|When you need help badly, throw this capsule and eight of your friends will magically appear.|
+||The Magic Capsule B|120U|Throw this capsule, and a barrier will surround you to protect you from enemies.|
+||Sukopako Motorcycle|200U|Not only is it fast. It can also break rocks. But it can't go in water. And it can't go in reverse.|
+||Peticopter|200U|It's like a helicopter that's equippped with a missile.|
 
+# GAMEPLAY
 Alex Kidd in Miracle World is a side-scrolling 2D platform game in which the player controls Alex as he travels through a series of connected stages, each filled with enemies, obstacles, and environmental hazards. The basic objective in every stage is to reach the end while avoiding contact with enemies and dangerous elements, since Alex dies instantly from a single hit. Movement is based on walking and jumping, and the player must carefully time jumps to cross gaps, avoid traps, and land safely on platforms. 
 
 A key part of the gameplay is the interaction with the environment, as Alex can break certain blocks using his punch. These blocks may hide money, items, or secret passages, encouraging exploration and experimentation rather than simply moving forward. The money collected throughout the stages can be used in shops or hidden areas to purchase items and vehicles that temporarily change how the game plays. These include vehicles such as a motorbike or a small helicopter, which allow Alex to move faster, cross dangerous areas more easily, or reach places that would otherwise be inaccessible. 
@@ -200,7 +213,13 @@ A key part of the gameplay is the interaction with the environment, as Alex can 
 Boss encounters are another defining gameplay feature and differ greatly from traditional action-based fights. Instead of using reflexes or attack patterns, many bosses are defeated through a game of rock–paper–scissors, known as jan-ken-pon. The player must correctly predict the boss’s choices and win multiple rounds to progress, while losing results in immediate death. 
 
 # CONTROLS
-
 Alex Kidd in Miracle World uses a very simple control scheme typical of mid-1980s console games, which has a directional pad and two action buttons. The directional pad is used to move Alex left and right across the screen and to control his movement while jumping, allowing the player to adjust positioning in midair. The other action button is used to punch, which is Alex’s main method of attacking enemies and interacting with the environment. In addition to movement and combat, the directional pad is used for contextual interactions, such as entering doors, activating vehicles, or selecting options during boss encounters. 
+
+Also, the controls may change if you have a vehicle engaged.
+|Sukopako Motorcycle|Peticopter|
+|:---|:---|
+|To accelerate -- RIGHT ARROW.|To pilot the helicopter -- ARROWS.|
+|To slow down -- LEFT ARROW.|To accelerate -- BUTTON 1.|
+|To jump -- BUTTON 1.|To fire a missile -- BUTTON 2.|
 
 ![controls](https://github.com/Alanium007/Alex-Kidd/blob/main/images/Controls.png)
