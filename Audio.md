@@ -123,7 +123,6 @@ The game includes several distinct music tracks that correspond to gameplay stat
 | [Peticopter Theme](https://github.com/Alanium007/Alex-Kidd/blob/main/07%20-%20Peticopter.wav) | Helicopter vehicle stages |
 | [Sukopako Theme](https://github.com/Alanium007/Alex-Kidd/blob/main/05-Sukopako-Motorcycle.wav) | Motorcycle vehicle stages |
 | [Janken Theme](https://github.com/Alanium007/Alex-Kidd/blob/main/06-Janken.wav)| Rock–paper–scissors boss encounters |
-| Item Jingle | Triggered when collecting items |
 | [Ending Theme](https://github.com/Alanium007/Alex-Kidd/blob/main/09-Ending.wav) | Played after completing the game |
 | [Game Over](https://github.com/Alanium007/Alex-Kidd/blob/main/10-Game-Over.wav) | Played when the player loses |
 
