@@ -142,7 +142,7 @@ Sound effects are triggered by specific gameplay events.
 | [Punch](https://github.com/Alanium007/Alex-Kidd/blob/main/Audios/02-Punch.wav) | Impact sound |
 | [Coin collection](https://github.com/Alanium007/Alex-Kidd/blob/main/Audios/03-CoinCollection.wav) | Short melodic jingle |
 | [Coin block](https://github.com/Alanium007/Alex-Kidd/blob/main/Audios/04-Coin-Block.wav) | High-pitched chime with a bright star-like tone |
-| [Block](https://github.com/Alanium007/Alex-Kidd/blob/main/Audios/05-Block.wav) | A deep heavy thud |
+| [Block break](https://github.com/Alanium007/Alex-Kidd/blob/main/Audios/05-Block.wav) | A deep heavy thud |
 | Enemy defeat | Noise burst |
 | Vehicle activation | Mechanical tone effect |
 | Boss interaction | Jingle trigger |
