@@ -115,16 +115,16 @@ The game includes several distinct music tracks that correspond to gameplay stat
 
 | Track Name | Usage |
 |-----------|------|
-| [Title Theme](https://github.com/Alanium007/Alex-Kidd/blob/main/01-Title-Screen.wav) | Main menu and title screen |
-| [Level Start](https://github.com/Alanium007/Alex-Kidd/blob/main/02-Level-Start.wav) | Played at the start of each level |
-| [Main Stage Theme](https://github.com/Alanium007/Alex-Kidd/blob/main/03-Main-Theme.wav) | Default overworld gameplay |
+| [Title Theme](https://github.com/Alanium007/Alex-Kidd/blob/main/Audios/01-Title-Screen.wav) | Main menu and title screen |
+| [Level Start](https://github.com/Alanium007/Alex-Kidd/blob/main/Audios/02-Level-Start.wav) | Played at the start of each level |
+| [Main Stage Theme](https://github.com/Alanium007/Alex-Kidd/blob/main/Audios/03-Main-Theme.wav) | Default overworld gameplay |
+| [Underwater Theme](https://github.com/Alanium007/Alex-Kidd/blob/main/Audios/04-Underwater.wav) | Swimming sections |
+| [Sukopako Theme](https://github.com/Alanium007/Alex-Kidd/blob/main/Audios/05-Sukopako-Motorcycle.wav) | Motorcycle vehicle stages |
+| [Janken Theme](https://github.com/Alanium007/Alex-Kidd/blob/main/Audios/06-Janken.wav)| Rock–paper–scissors boss encounters |
+| [Peticopter Theme](https://github.com/Alanium007/Alex-Kidd/blob/main/Audios/07-Peticopter.wav) | Helicopter vehicle stages |
 | [Castle Theme](https://github.com/Alanium007/Alex-Kidd/blob/main/08-Castle.wav) | Castle and dungeon areas |
-| [Underwater Theme](https://github.com/Alanium007/Alex-Kidd/blob/main/04-Underwater.wav) | Swimming sections |
-| [Peticopter Theme](https://github.com/Alanium007/Alex-Kidd/blob/main/07%20-%20Peticopter.wav) | Helicopter vehicle stages |
-| [Sukopako Theme](https://github.com/Alanium007/Alex-Kidd/blob/main/05-Sukopako-Motorcycle.wav) | Motorcycle vehicle stages |
-| [Janken Theme](https://github.com/Alanium007/Alex-Kidd/blob/main/06-Janken.wav)| Rock–paper–scissors boss encounters |
-| [Ending Theme](https://github.com/Alanium007/Alex-Kidd/blob/main/09-Ending.wav) | Played after completing the game |
-| [Game Over](https://github.com/Alanium007/Alex-Kidd/blob/main/10-Game-Over.wav) | Played when the player loses |
+| [Ending Theme](https://github.com/Alanium007/Alex-Kidd/blob/main/Audios/09-Ending.wav) | Played after completing the game |
+| [Game Over](https://github.com/Alanium007/Alex-Kidd/blob/main/Audios/10-Game-Over.wav) | Played when the player loses |
 
 All tracks are optimized for the **three tone channels + one noise channel** limitation.
 
