@@ -139,7 +139,7 @@ Sound effects are triggered by specific gameplay events.
 | Event | Description |
 |------|-------------|
 | [Jump](https://github.com/Alanium007/Alex-Kidd/blob/main/Audios/01-Jump.wav) | Short tone sweep |
-| Punch | Impact sound |
+| [Punch](https://github.com/Alanium007/Alex-Kidd/blob/main/Audios/02-Punch.wav) | Impact sound |
 | [Coin collection](https://github.com/Alanium007/Alex-Kidd/blob/main/Audios/03-CoinCollection.wav) | Short melodic jingle |
 | Enemy defeat | Noise burst |
 | Vehicle activation | Mechanical tone effect |
